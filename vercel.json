@@ -1,4 +1,9 @@
 {
     "cleanUrls": true,
-    "trailingSlash": false
+    "trailingSlash": false,
+    "redirects": [
+        { "source": "/pitch", "destination": "/book", "permanent": true },
+        { "source": "/pitch.html", "destination": "/book", "permanent": true },
+        { "source": "/pitch/", "destination": "/book", "permanent": true }
+    ]
 }

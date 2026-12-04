@@ -55,12 +55,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.appproguy.com/pitch</loc>
-    <lastmod>2026-04-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.appproguy.com/blog</loc>
     <lastmod>2026-05-01</lastmod>
     <changefreq>weekly</changefreq>
