@@ -154,6 +154,18 @@
   .local-teaser a:hover{background:var(--lime);color:var(--black)}
   .local-teaser a:focus-visible{outline:3px solid var(--black);outline-offset:3px}
   @media(max-width:760px){.local-teaser{grid-template-columns:1fr;padding:22px 20px;box-shadow:4px 4px 0 var(--black)}.local-teaser a{white-space:normal;text-align:center}}
+
+  .ai-teaser{margin-top:24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 32px;align-items:center;background:var(--white);border:2px solid var(--black);box-shadow:6px 6px 0 var(--black);padding:26px 28px}
+  .ai-teaser-eyebrow{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.32em;text-transform:uppercase;opacity:.55;margin-bottom:10px}
+  .ai-teaser h3{font-family:'Playfair Display',serif;font-size:clamp(26px,3vw,36px);line-height:1;letter-spacing:-.02em;margin-bottom:10px}
+  .ai-teaser p{font-size:14px;line-height:1.6;max-width:640px}
+  .ai-teaser-chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:16px 0 0;padding:0}
+  .ai-teaser-chips li{border:1px solid var(--black);background:var(--lime);padding:6px 10px;font-size:10px;letter-spacing:.04em}
+  .ai-teaser a{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;background:var(--black);color:var(--white);border:1px solid var(--black);padding:16px 22px;min-height:48px;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;box-shadow:3px 3px 0 var(--lime);transition:background .2s,color .2s;text-align:center}
+  .ai-teaser a:hover{background:var(--lime);color:var(--black)}
+  .ai-teaser a:focus-visible{outline:3px solid var(--black);outline-offset:3px}
+  @media(max-width:760px){.ai-teaser{grid-template-columns:1fr;padding:22px 20px;box-shadow:4px 4px 0 var(--black)}.ai-teaser a{white-space:normal}}
+
   @media(max-width:980px){.live-work{padding:0 20px 80px}.live-work-head,.work-gallery{grid-template-columns:1fr}.live-work-head{gap:20px}.work-meta{grid-template-columns:1fr}.work-visit{justify-self:start}.work-card--system{grid-template-columns:1fr}.work-card--system .work-frame{aspect-ratio:16/11;min-height:0;border-right:0;border-bottom:2px solid var(--black)}.work-card--system .work-meta{padding:24px}}
   @media(max-width:600px){.work-steps{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}}
   .morph{position:relative;height:580px;border:2px solid var(--black);background:var(--white);overflow:hidden}
@@ -972,6 +984,19 @@
         <p>Simple sites for salons, barbers, cleaners, plumbers, garden services, auto repair and pet groomers. <strong>From R3,500 once-off + R350/month, domain included.</strong></p>
       </div>
       <a href="/local-websites" data-event="local_websites_teaser_click">See local websites</a>
+    </aside>
+    <aside class="ai-teaser" aria-labelledby="ai-teaser-title">
+      <div>
+        <p class="ai-teaser-eyebrow">AI automation</p>
+        <h3 id="ai-teaser-title">Who needs an AI agency?</h3>
+        <p>If enquiries sit in WhatsApp, quotes go out late, or your team still chases invoices and documents by hand, see which workflows AI can take off your team.</p>
+        <ul class="ai-teaser-chips">
+          <li>Missed or late enquiry replies</li>
+          <li>Quotes that take too long</li>
+          <li>Invoices and documents chased by hand</li>
+        </ul>
+      </div>
+      <a href="/who-needs-ai" data-event="who_needs_ai_teaser_click">See where AI can help</a>
     </aside>
   </div>
 </section>

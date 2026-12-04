@@ -1,0 +1,1789 @@
+{
+  "version": 2,
+  "page": {
+    "url": "/who-needs-ai",
+    "title": "Who needs an AI agency? | App Pro Guy",
+    "description": "See how AI can take enquiry follow-up, quotes, invoices, bookings and admin off a Pretoria or Gauteng team. Find your field, then book a free 30-minute workflow audit.",
+    "h1": "Who needs an AI agency?",
+    "subline": "Still chasing enquiries, quotes and paperwork?",
+    "softerLine": "Most businesses are still chasing enquiries, quotes and paperwork by hand."
+  },
+  "useCases": [
+    {
+      "id": "uc-enquiries",
+      "name": "Enquiry capture and follow-up",
+      "summary": "Requests from WhatsApp, the website and email go into one list, get tagged, and a first reply is drafted. A person sends it."
+    },
+    {
+      "id": "uc-quotes",
+      "name": "Quote preparation and follow-up",
+      "summary": "One quote type is drafted from an approved price list, missing details are flagged, and open quotes are tracked. A person checks the numbers and sends. Complex estimating is a bigger project."
+    },
+    {
+      "id": "uc-invoices",
+      "name": "Invoice reminders and dispute routing",
+      "summary": "Overdue accounts are flagged, a reminder is drafted, and disputed-looking accounts are routed to a person. A person approves every message. This does not promise faster payment."
+    },
+    {
+      "id": "uc-documents",
+      "name": "Onboarding and missing documents",
+      "summary": "One checklist, an upload link, reminders, and a status board. The team handles exceptions."
+    },
+    {
+      "id": "uc-bookings",
+      "name": "Bookings, reminders and exceptions",
+      "summary": "A request is captured, a confirmation and a reminder are drafted, and awkward cases go to the team. Custom work only when ordinary booking software is not enough."
+    },
+    {
+      "id": "uc-inbox",
+      "name": "Shared inbox triage",
+      "summary": "Incoming mail or chat is sorted, replies are drafted from answers already approved, and the rest goes to a person with the context intact. Not a standalone public FAQ chatbot."
+    },
+    {
+      "id": "uc-handovers",
+      "name": "Job handovers, status and proof",
+      "summary": "Required information is checked, status is tracked for one job type, and proof of work is kept in one place. Customer updates go out only after approval. Full dispatch, routing and ERP are later."
+    },
+    {
+      "id": "uc-reports",
+      "name": "Weekly owner report",
+      "summary": "A weekly summary is drafted from files the business already keeps, and exceptions are flagged. A person checks it before it is shared."
+    },
+    {
+      "id": "uc-tenders",
+      "name": "Tender and compliance admin",
+      "summary": "Selected sources are watched, deadlines and required-document checklists are kept, and expiry is flagged. The team still writes and submits the bid. No promise to win work."
+    },
+    {
+      "id": "uc-content",
+      "name": "Content drafts from your own work",
+      "summary": "Posts are drafted from the client's own offers and photos, and a person approves before anything is published. Weak as a standalone sale, so it is used sparingly."
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-building-property",
+      "label": "Building and property",
+      "fieldIds": [
+        "contractors",
+        "property",
+        "energy-solar",
+        "cleaning",
+        "pest-control",
+        "waste"
+      ]
+    },
+    {
+      "id": "group-business-services",
+      "label": "Business services",
+      "fieldIds": [
+        "professional-services",
+        "finance-brokers",
+        "legal",
+        "gov-suppliers",
+        "training",
+        "recruitment"
+      ]
+    },
+    {
+      "id": "group-trade-industry",
+      "label": "Trade and industry",
+      "fieldIds": [
+        "suppliers",
+        "workshops",
+        "manufacturing",
+        "print-signage",
+        "mining-services"
+      ]
+    },
+    {
+      "id": "group-health-care",
+      "label": "Health and care",
+      "fieldIds": [
+        "medical",
+        "veterinary",
+        "funeral"
+      ]
+    },
+    {
+      "id": "group-people-lifestyle",
+      "label": "People and lifestyle",
+      "fieldIds": [
+        "hospitality",
+        "beauty",
+        "sports-fitness",
+        "events",
+        "travel"
+      ]
+    },
+    {
+      "id": "group-retail-commerce",
+      "label": "Retail and commerce",
+      "fieldIds": [
+        "retail",
+        "ecommerce",
+        "car-sales"
+      ]
+    },
+    {
+      "id": "group-movement-supply",
+      "label": "Movement and supply",
+      "fieldIds": [
+        "logistics"
+      ]
+    },
+    {
+      "id": "group-creative-digital",
+      "label": "Creative and digital",
+      "fieldIds": [
+        "creative-arts",
+        "telecom",
+        "media"
+      ]
+    },
+    {
+      "id": "group-security",
+      "label": "Security",
+      "fieldIds": [
+        "security"
+      ]
+    },
+    {
+      "id": "group-agriculture",
+      "label": "Agriculture",
+      "fieldIds": [
+        "agriculture"
+      ]
+    },
+    {
+      "id": "group-education",
+      "label": "Education",
+      "fieldIds": [
+        "education"
+      ]
+    },
+    {
+      "id": "group-community-faith",
+      "label": "Community and faith",
+      "fieldIds": [
+        "nonprofits",
+        "churches"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "contractors",
+      "label": "Contractors, trades and construction",
+      "kind": "common",
+      "groupId": "group-building-property",
+      "scene": "Site enquiries, quotes and job updates often live in WhatsApp, and the week disappears into follow-up.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-quotes",
+        "uc-invoices",
+        "uc-handovers",
+        "uc-tenders"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A WhatsApp photo of a leaking roof can sit until Monday. Incoming site requests go into one list, and a first reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "A voice note or a messy email should become a quote, but it goes out late, or not at all. One quote type is drafted from your approved rates, and open quotes are kept on a list. You check the numbers and send."
+        },
+        {
+          "useCaseId": "uc-handovers",
+          "label": "Job handovers",
+          "text": "A job starts without the address, the access code or the photos. Required details are checked, status is tracked for one job type, and proof of work is kept in one place."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Progress and retention invoices are chased from memory. A polite reminder is drafted from your overdue list, and you approve it before it goes out. This does not promise that a customer will pay."
+        },
+        {
+          "useCaseId": "uc-tenders",
+          "label": "Tender admin",
+          "text": "Bid deadlines and required documents live in too many places. The sources you already use can be watched, and the team reminded about gaps. Your team still writes and submits the bid."
+        }
+      ],
+      "notes": [
+        "Construction is merged into this field, not a separate card."
+      ]
+    },
+    {
+      "id": "property",
+      "label": "Property agencies and managing agents",
+      "kind": "common",
+      "groupId": "group-building-property",
+      "scene": "Viewings, applicant documents and maintenance tickets arrive faster than the team can file them.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-documents",
+        "uc-bookings",
+        "uc-inbox",
+        "uc-handovers"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A viewing request sits in WhatsApp while the person follows up twice. Site, WhatsApp and email enquiries go into one list, and a first reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-bookings",
+          "label": "Bookings",
+          "text": "Viewings and inspections clash, and reminders are uneven. A request is captured, a confirmation and a reminder are drafted, and awkward cases are flagged for your team."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Lease packs, identity checks and signed forms are chased by hand. One checklist shows what is still missing. Your team makes the decisions. Tenant and credit decisions stay with you."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "Tenants and owners ask the same questions every week. Replies are drafted from answers you have approved, and exceptions go to a person."
+        },
+        {
+          "useCaseId": "uc-handovers",
+          "label": "Job handovers",
+          "text": "A maintenance ticket starts with a blurry photo and no unit number. Required information is checked, status is tracked, and proof of the completed work is kept in one place."
+        }
+      ]
+    },
+    {
+      "id": "energy-solar",
+      "label": "Energy and solar installers",
+      "kind": "edge",
+      "groupId": "group-building-property",
+      "scene": "Site enquiries, quotes and compliance documents often live in WhatsApp, and the week disappears into follow-up.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-quotes",
+        "uc-documents",
+        "uc-handovers",
+        "uc-invoices",
+        "uc-tenders"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A roof photo or a site request sits until Monday. Incoming requests go into one list, and a first reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "A site visit should become a quote from your rates, but it goes out late. One quote type is drafted, and open quotes are kept on a list. You check the numbers and send."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Certificates, compliance forms and signed approvals expire or go missing. One checklist and date reminders show the gaps."
+        },
+        {
+          "useCaseId": "uc-handovers",
+          "label": "Job handovers",
+          "text": "A crew leaves without a complete address, access notes or photos of the finished work. Required details are checked, status is tracked for one job type, and proof is kept in one place."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Installed jobs wait to be billed, then wait to be chased. A reminder is drafted from your overdue list, and you approve it."
+        }
+      ]
+    },
+    {
+      "id": "cleaning",
+      "label": "Cleaning and facilities services",
+      "kind": "edge",
+      "groupId": "group-building-property",
+      "scene": "Recurring cleans, once-off jobs and proof of work are the business. Follow-up is still manual.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-quotes",
+        "uc-invoices",
+        "uc-bookings",
+        "uc-handovers"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A quote request for an office or a complex arrives on WhatsApp and waits. It goes onto one list, and a first reply is drafted."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "Site size, frequency and extras should become a quote from your rates. One quote type is drafted. You check and send."
+        },
+        {
+          "useCaseId": "uc-bookings",
+          "label": "Bookings",
+          "text": "Recurring and once-off jobs clash, and the client is not reminded. A request is captured and a confirmation is drafted. Awkward changes go to your team."
+        },
+        {
+          "useCaseId": "uc-handovers",
+          "label": "Job handovers",
+          "text": "A team leaves without a signed checklist or photos of the finished work. Required proof is checked and kept for one job type."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Completed months are billed late, then chased late. A reminder is drafted, and you approve it."
+        }
+      ]
+    },
+    {
+      "id": "pest-control",
+      "label": "Pest control",
+      "kind": "edge",
+      "groupId": "group-building-property",
+      "scene": "Call-outs and follow-up visits should be routine. Status and invoices still live in a chat thread.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-quotes",
+        "uc-bookings",
+        "uc-handovers",
+        "uc-invoices"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A call-out request sits on WhatsApp until someone is free. Requests go into one list, and a first reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "A site or a treatment request should become a quote from your rates. One quote type is drafted, and open quotes are tracked. You check and send."
+        },
+        {
+          "useCaseId": "uc-bookings",
+          "label": "Bookings",
+          "text": "Visits clash, and the client is not always reminded. A confirmation and a reminder are drafted, and awkward changes go to your team."
+        },
+        {
+          "useCaseId": "uc-handovers",
+          "label": "Job handovers",
+          "text": "A technician leaves without a signed checklist or photos of the work. Required proof is checked and kept for one job type."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Completed visits are billed late, then chased late. A reminder is drafted, and you approve it."
+        }
+      ]
+    },
+    {
+      "id": "waste",
+      "label": "Waste and recycling",
+      "kind": "edge",
+      "groupId": "group-building-property",
+      "scene": "Collections and skip drops should be routine. Status and invoices still live in a chat.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-quotes",
+        "uc-bookings",
+        "uc-handovers",
+        "uc-invoices"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A collection request sits on WhatsApp until someone is free. It goes onto one list, and a first reply is drafted."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "Load size, frequency and extras should become a quote from your rates. One quote type is drafted. You check and send."
+        },
+        {
+          "useCaseId": "uc-bookings",
+          "label": "Bookings",
+          "text": "Recurring and once-off collections clash, and the client is not reminded. A confirmation is drafted, and awkward changes go to your team."
+        },
+        {
+          "useCaseId": "uc-handovers",
+          "label": "Job handovers",
+          "text": "A team leaves without a signed slip or photos of the collection. Required proof is checked and kept for one job type."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Completed collections are billed late, then chased late. A reminder is drafted, and you approve it."
+        }
+      ]
+    },
+    {
+      "id": "professional-services",
+      "label": "Professional services",
+      "kind": "common",
+      "groupId": "group-business-services",
+      "scene": "The billable work is fine. The week is lost to inboxes, outstanding documents and follow-up.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-invoices",
+        "uc-documents",
+        "uc-inbox",
+        "uc-reports"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "New work arrives by email and WhatsApp, and follow-up depends on who is in the office. Requests go into one list, and a first reply is drafted from wording you have approved."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Onboarding still means chasing the same outstanding files. One checklist, an upload link, reminders and a status board keep the collection moving. Your team handles the exceptions."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "The practice inbox is a pile of the same questions. Incoming mail is sorted, replies are drafted from answers you have already approved, and the rest goes to a person with the context intact."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Fees and retainers are followed up from memory. A polite reminder is drafted from your overdue list, and you send it."
+        },
+        {
+          "useCaseId": "uc-reports",
+          "label": "Weekly report",
+          "text": "A partner spends the start of the week compiling a status summary. A draft is prepared from the records you already keep, and you check it before it is shared."
+        }
+      ],
+      "disclaimer": "This is admin and delivery support, not legal, accounting or professional advice."
+    },
+    {
+      "id": "finance-brokers",
+      "label": "Financial advisers, brokers and insurance intermediaries",
+      "kind": "common",
+      "groupId": "group-business-services",
+      "scene": "The advice is yours. The week is lost to renewals, outstanding documents and a crowded inbox.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-documents",
+        "uc-inbox",
+        "uc-invoices",
+        "uc-bookings"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A new enquiry sits until someone is free. Requests go into one list, and a first admin reply is drafted from wording you have approved."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Policy packs, identity checks and signed forms are chased by hand. One checklist shows what is still missing. Your team stays in control of the files."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "The same \"is my policy active?\" and renewal questions arrive all week. Replies are drafted from answers you have approved. Anything that needs advice goes to a person."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Fees and outstanding premiums are followed up from a list. A polite reminder is drafted, and you approve it."
+        },
+        {
+          "useCaseId": "uc-bookings",
+          "label": "Bookings",
+          "text": "Review meetings are arranged in a chat, then clash. A confirmation and a reminder are drafted, and awkward cases are flagged."
+        }
+      ],
+      "disclaimer": "This is admin only. We do not give financial advice, and we do not automate underwriting, claims or investment decisions. Accountants and bookkeepers sit under Professional services."
+    },
+    {
+      "id": "legal",
+      "label": "Legal practices and conveyancers",
+      "kind": "edge",
+      "groupId": "group-business-services",
+      "scene": "The legal work is yours. The week is lost to outstanding documents, inboxes and billing follow-up.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-documents",
+        "uc-inbox",
+        "uc-invoices",
+        "uc-reports"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "New matters arrive by email and WhatsApp, and follow-up depends on who is in the office. Requests go into one list, and a first admin reply is drafted from wording you have approved."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Onboarding and conveyancing packs still mean chasing the same outstanding files. One checklist, an upload link, reminders and a status board keep the collection moving. Your team handles the exceptions."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "The practice inbox is a pile of the same status questions. Incoming mail is sorted, replies are drafted from answers you have already approved, and the rest goes to a person with the context intact."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Fees and disbursements are followed up from memory. A polite reminder is drafted from your overdue list, and you send it."
+        },
+        {
+          "useCaseId": "uc-reports",
+          "label": "Weekly report",
+          "text": "A partner spends the start of the week compiling a matter summary. A draft is prepared from the records you already keep, and you check it before it is shared."
+        }
+      ],
+      "disclaimer": "This is admin and delivery support only. We do not give legal advice, and we do not automate legal conclusions."
+    },
+    {
+      "id": "gov-suppliers",
+      "label": "Government and corporate suppliers",
+      "kind": "common",
+      "groupId": "group-business-services",
+      "scene": "The work is real, but the admin around documents, deadlines and purchase orders is what slows the week.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-quotes",
+        "uc-invoices",
+        "uc-documents",
+        "uc-reports",
+        "uc-tenders"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A request from a portal or a shared inbox sits until someone files it. It goes onto one list, and a first response is drafted for you to review."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "A price request has to match an approved list, then be followed up. One quote type is drafted, and open quotes are tracked. You check and send."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Certificates and signed forms expire without anyone noticing. A checklist of dates and documents, with reminders about gaps and expiry, keeps the pack ready."
+        },
+        {
+          "useCaseId": "uc-tenders",
+          "label": "Tender admin",
+          "text": "Deadlines live in too many places. The sources you already use can be watched, and a checklist kept. Your team still writes and submits the bid. This does not promise that you will win work."
+        },
+        {
+          "useCaseId": "uc-reports",
+          "label": "Weekly report",
+          "text": "Status for open submissions and outstanding documents is compiled by hand. A weekly summary can be drafted from the lists you already keep, for you to check."
+        }
+      ],
+      "disclaimer": "This is for suppliers to government and corporate buyers, not for government departments themselves."
+    },
+    {
+      "id": "training",
+      "label": "Training and appointment-based services",
+      "kind": "common",
+      "groupId": "group-business-services",
+      "scene": "Enquiries, places on a course and reminders should be routine. They still live in a diary and a chat thread.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-invoices",
+        "uc-documents",
+        "uc-bookings",
+        "uc-inbox",
+        "uc-content"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A course enquiry waits over the weekend. Website and WhatsApp requests are captured, tagged, and a first reply is drafted."
+        },
+        {
+          "useCaseId": "uc-bookings",
+          "label": "Bookings",
+          "text": "The diary and WhatsApp are doing the same job, and people are not always reminded. A confirmation and a reminder are drafted, and cancellations or odd requests go to your team. If ordinary booking software already solves this, that is the honest answer."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Registration forms, proof of payment or attendance records are chased by hand. One checklist shows what is outstanding."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Course fees and outstanding balances are followed up from a list. A polite reminder is drafted, and you approve it."
+        },
+        {
+          "useCaseId": "uc-content",
+          "label": "Content drafts",
+          "text": "You already have photos and dates, but posts go out late. Drafts can be prepared from your own material, and you approve them before anything is published."
+        }
+      ]
+    },
+    {
+      "id": "recruitment",
+      "label": "Recruitment and HR agencies",
+      "kind": "edge",
+      "groupId": "group-business-services",
+      "scene": "Roles and candidates move quickly. The admin around enquiries, documents and follow-up is what slips.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-documents",
+        "uc-inbox",
+        "uc-bookings",
+        "uc-reports"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A new role or a candidate query sits in the inbox. Requests go into one list, and a first reply is drafted from wording you have approved."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Packs and outstanding information are chased by hand. One checklist shows what is still missing. Your team stays in control of the files."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "The same \"is this role still open?\" questions arrive all week. Replies are drafted from answers you have approved, and the rest goes to a person."
+        },
+        {
+          "useCaseId": "uc-bookings",
+          "label": "Bookings",
+          "text": "Interviews clash, and reminders are uneven. A confirmation and a reminder are drafted, and awkward cases are flagged for your team."
+        },
+        {
+          "useCaseId": "uc-reports",
+          "label": "Weekly report",
+          "text": "Open roles and outstanding follow-ups are compiled by hand. A weekly summary can be drafted from the lists you already keep, for you to check."
+        }
+      ],
+      "disclaimer": "This is admin only. We do not automate hiring, screening-out, or other significant people decisions. Those stay with your team."
+    },
+    {
+      "id": "suppliers",
+      "label": "Industrial and automotive suppliers",
+      "kind": "common",
+      "groupId": "group-trade-industry",
+      "scene": "Repeat orders, certificates and overdue accounts should be routine. They still depend on who saw the email.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-quotes",
+        "uc-invoices",
+        "uc-documents",
+        "uc-reports",
+        "uc-tenders"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A buyer sends a part number and the reply depends on who opened it first. Website, email and WhatsApp requests go into one list, and a first response is drafted."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "Price-list quotes go out late when the office is busy. A draft is prepared from your approved list, and open quotes are tracked. You check and send. Complex estimating is a bigger project."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "A customer pack is missing a certificate, a data sheet or a signed form. One checklist, reminders and a status board show what is still outstanding."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Overdue accounts are chased by hand from a spreadsheet. A reminder is drafted, and accounts that look disputed are passed to a person. You approve every message."
+        },
+        {
+          "useCaseId": "uc-reports",
+          "label": "Weekly report",
+          "text": "Someone spends Monday copying order and delivery figures into a summary. That weekly report can be drafted from the files you already keep, with anything that looks off flagged for you to check."
+        }
+      ]
+    },
+    {
+      "id": "workshops",
+      "label": "Repair shops and workshops",
+      "kind": "common",
+      "groupId": "group-trade-industry",
+      "scene": "The floor knows the job. The office is still chasing status, quotes and payment in a group chat.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-quotes",
+        "uc-invoices",
+        "uc-bookings",
+        "uc-handovers"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "\"Is it ready?\" arrives on WhatsApp and sits in the thread. Requests go into one list, and a status reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-bookings",
+          "label": "Bookings",
+          "text": "Drop-off times live in a diary and on WhatsApp at once. A request is captured, a confirmation is drafted, and awkward slots are flagged for your team."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "A photo of a bumper, a gate or a machine should become a quote. One job type is drafted from your approved rates. You check the numbers and send."
+        },
+        {
+          "useCaseId": "uc-handovers",
+          "label": "Job handovers",
+          "text": "Parts, approvals and \"who is doing this\" get lost between the floor and the office. Status is tracked for one job type, and photos and sign-off are kept together."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Finished jobs wait to be billed, then wait to be chased. Overdue accounts are flagged and a reminder is drafted. You approve every message."
+        }
+      ]
+    },
+    {
+      "id": "manufacturing",
+      "label": "Manufacturing (mid-size, not OEMs)",
+      "kind": "edge",
+      "groupId": "group-trade-industry",
+      "scene": "Repeat orders, certificates and overdue accounts should be routine. They still depend on who saw the email.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-quotes",
+        "uc-invoices",
+        "uc-documents",
+        "uc-reports",
+        "uc-handovers"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A buyer sends a part or a job request and the reply depends on who opened it first. Requests go into one list, and a first response is drafted."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "Price-list quotes go out late when the office is busy. A draft is prepared from your approved list, and open quotes are tracked. You check and send."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "A pack is missing a certificate or a signed form. One checklist, reminders and a status board show what is still outstanding."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Overdue accounts are chased by hand from a spreadsheet. A reminder is drafted, and accounts that look disputed are passed to a person. You approve every message."
+        },
+        {
+          "useCaseId": "uc-reports",
+          "label": "Weekly report",
+          "text": "Someone spends Monday copying order figures into a summary. That weekly report can be drafted from the files you already keep, with anything that looks off flagged for you to check."
+        }
+      ],
+      "disclaimer": "This is for mid-size manufacturers and job shops, not for vehicle manufacturers."
+    },
+    {
+      "id": "print-signage",
+      "label": "Print, signage and fabrication",
+      "kind": "edge",
+      "groupId": "group-trade-industry",
+      "scene": "The brief arrives as a picture on WhatsApp. The job then waits for a quote, a status update, or an invoice.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-quotes",
+        "uc-invoices",
+        "uc-inbox",
+        "uc-handovers"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A brief sits until someone opens the thread. Requests are captured, and a first reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "Artwork, size and quantity should become a quote from your price list. One quote type is drafted, and quotes that were never followed up are tracked. You check the numbers."
+        },
+        {
+          "useCaseId": "uc-handovers",
+          "label": "Job handovers",
+          "text": "A job starts without final artwork or a delivery address. Missing details are flagged, status is tracked, and proof of the finished work is kept."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "\"Where is my order?\" lands in a shared inbox. A status reply is drafted from the job record, and you send it."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Finished jobs wait to be invoiced, then wait to be paid. A reminder is drafted from your overdue list, and you approve it."
+        }
+      ]
+    },
+    {
+      "id": "mining-services",
+      "label": "Mining services and suppliers",
+      "kind": "edge",
+      "groupId": "group-trade-industry",
+      "scene": "The work is real, but the admin around quotes, certificates and purchase orders is what slows the week.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-quotes",
+        "uc-documents",
+        "uc-invoices",
+        "uc-tenders",
+        "uc-handovers"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A request from a buyer or a site sits until someone files it. It goes onto one list, and a first response is drafted for you to review."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "A price request has to match an approved list, then be followed up. One quote type is drafted, and open quotes are tracked. You check and send."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Certificates and signed forms expire without anyone noticing. A checklist of dates and documents, with reminders about gaps and expiry, keeps the pack ready."
+        },
+        {
+          "useCaseId": "uc-tenders",
+          "label": "Tender admin",
+          "text": "Deadlines live in too many places. The sources you already use can be watched, and a checklist kept. Your team still writes and submits the bid. This does not promise that you will win work."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Completed jobs are billed late, then chased late. A reminder is drafted from your overdue list, and you approve it."
+        }
+      ],
+      "disclaimer": "This is for smaller service firms and suppliers, not for mining houses."
+    },
+    {
+      "id": "medical",
+      "label": "Medical and healthcare practices",
+      "kind": "common",
+      "groupId": "group-health-care",
+      "scene": "Clinical care is yours. The leaks are usually bookings, forms, enquiries and unpaid accounts.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-invoices",
+        "uc-documents",
+        "uc-bookings",
+        "uc-inbox"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-bookings",
+          "label": "Bookings",
+          "text": "Appointments are made by phone and WhatsApp, and reminders are uneven. A request is captured, a confirmation and a reminder are drafted, and awkward cases are flagged for your team."
+        },
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A new-patient or referral message waits until reception is free. Incoming requests go into one list, and a first admin reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Forms, consents or outstanding information are chased by hand. One checklist shows what is missing. The practice stays in control of the records."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "The same hours, fees and \"is there a slot?\" questions arrive all day. Replies are drafted from answers you have approved. Anything clinical goes to a person."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Outstanding accounts are followed up from a book or a spreadsheet. A polite reminder is drafted, and you approve it before it goes out."
+        }
+      ],
+      "disclaimer": "This is admin only. It covers private medical and dental practices, allied health such as physiotherapy, occupational therapy, psychology and dietetics, and clinics that sit in those teams. We do not give clinical advice, and we do not automate diagnosis or treatment. We do not claim to store, process or manage patient records or clinical data. Large hospital groups are not the audience for this page."
+    },
+    {
+      "id": "veterinary",
+      "label": "Veterinary practices",
+      "kind": "edge",
+      "groupId": "group-health-care",
+      "scene": "Clinical care is yours. The leaks are usually bookings, reminders, enquiries and unpaid accounts.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-bookings",
+        "uc-documents",
+        "uc-inbox",
+        "uc-invoices"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-bookings",
+          "label": "Bookings",
+          "text": "Appointments are made by phone and WhatsApp, and reminders are uneven. A request is captured, a confirmation and a reminder are drafted, and awkward cases are flagged for your team."
+        },
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A new-patient or follow-up message waits until reception is free. Incoming requests go into one list, and a first admin reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Forms or outstanding information are chased by hand. One checklist shows what is missing. The practice stays in control of the records."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "The same hours, fees and \"is there a slot?\" questions arrive all day. Replies are drafted from answers you have approved. Anything clinical goes to a person."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Outstanding accounts are followed up from a book or a spreadsheet. A polite reminder is drafted, and you approve it before it goes out."
+        }
+      ],
+      "disclaimer": "This is admin only. We do not give clinical advice, and we do not automate diagnosis or treatment. We do not claim to store, process or manage patient records or clinical data."
+    },
+    {
+      "id": "funeral",
+      "label": "Funeral services",
+      "kind": "edge",
+      "groupId": "group-health-care",
+      "scene": "Families need clear, careful answers. The admin around bookings, documents and follow-up still has to be done.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-bookings",
+        "uc-documents",
+        "uc-inbox",
+        "uc-invoices"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A first call or message needs a calm, timely reply. Incoming requests go into one list, and a first admin reply is drafted from wording you have approved. You send it."
+        },
+        {
+          "useCaseId": "uc-bookings",
+          "label": "Bookings",
+          "text": "Service times, viewings and transport slots can clash. A request is captured, a confirmation and a reminder are drafted, and sensitive exceptions go straight to a person."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Forms and outstanding information are chased by hand. One checklist shows what is missing. Your team stays in control of the records."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "The same hours, process and \"what happens next?\" questions arrive through the week. Replies are drafted from answers you have approved. Anything that needs a personal response goes to a person."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Outstanding accounts are followed up carefully from a list. A polite reminder is drafted, and you approve it before it goes out."
+        }
+      ],
+      "disclaimer": "This is admin support only, written with care. We do not give clinical advice, and we do not claim to handle sensitive records automatically."
+    },
+    {
+      "id": "hospitality",
+      "label": "Hospitality and tourism",
+      "kind": "common",
+      "groupId": "group-people-lifestyle",
+      "scene": "Tables, rooms and event dates should be routine. They still live in a diary and a WhatsApp thread.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-quotes",
+        "uc-invoices",
+        "uc-bookings",
+        "uc-inbox",
+        "uc-content"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A booking or venue question sits until someone is free. Website, email and WhatsApp requests go into one list, and a first reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-bookings",
+          "label": "Bookings",
+          "text": "The diary and the chat are doing the same job, and reminders are uneven. A request is captured, a confirmation and a reminder are drafted, and awkward dates go to your team."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "The same hours, menu or \"is this date free?\" questions arrive all day. Replies are drafted from answers you have approved, and the rest goes to a person."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "A function or stay request should become a quote from your rates. One quote type is drafted, and open quotes are tracked. You check and send."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Deposits and outstanding balances are followed up from a list. A polite reminder is drafted, and you approve it."
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "Beauty, salons and wellness",
+      "kind": "common",
+      "groupId": "group-people-lifestyle",
+      "scene": "The chair is booked. The office is still chasing confirmations, no-shows and unpaid visits on WhatsApp.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-bookings",
+        "uc-inbox",
+        "uc-invoices",
+        "uc-content"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-bookings",
+          "label": "Bookings",
+          "text": "Appointments live in a diary and in a chat at once. A request is captured, a confirmation and a reminder are drafted, and clashes are flagged for your team."
+        },
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "\"Do you have a gap this afternoon?\" sits in the thread. Requests go into one list, and a first reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "Hours, prices and \"what do you offer?\" arrive all day. Replies are drafted from answers you have approved."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Products and unfinished packages are chased by hand. A reminder is drafted from your overdue list, and you approve it."
+        },
+        {
+          "useCaseId": "uc-content",
+          "label": "Content drafts",
+          "text": "You already have photos of the work, but posts go out late. Drafts can be prepared from your own pictures, and you approve them before anything is published."
+        }
+      ]
+    },
+    {
+      "id": "sports-fitness",
+      "label": "Sports, fitness and recreation",
+      "kind": "common",
+      "groupId": "group-people-lifestyle",
+      "scene": "Classes, memberships and unpaid fees should be predictable. Follow-up still depends on who saw the message.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-bookings",
+        "uc-invoices",
+        "uc-inbox",
+        "uc-content"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A membership or class question waits in WhatsApp. Requests go into one list, and a first reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-bookings",
+          "label": "Bookings",
+          "text": "Sessions and trials are arranged in a chat, then forgotten. A confirmation and a reminder are drafted, and awkward cases go to your team."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Monthly fees and unpaid sessions are followed up from a spreadsheet. A polite reminder is drafted, and you approve it."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "The same timetable and \"is there a space?\" questions arrive all week. Replies are drafted from answers you have approved."
+        },
+        {
+          "useCaseId": "uc-content",
+          "label": "Content drafts",
+          "text": "You already have class photos and dates, but posts go out late. Drafts are prepared from your own material, and you approve them first."
+        }
+      ]
+    },
+    {
+      "id": "events",
+      "label": "Events",
+      "kind": "edge",
+      "groupId": "group-people-lifestyle",
+      "scene": "The date is set. The brief, the quote and the unpaid invoice still have to be chased.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-quotes",
+        "uc-bookings",
+        "uc-invoices",
+        "uc-inbox",
+        "uc-content"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A date or a brief sits in WhatsApp until someone opens it. Requests go into one list, and a first reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "A guest count and a brief should become a quote from your rates. One quote type is drafted, and open quotes are tracked. You check the numbers and send."
+        },
+        {
+          "useCaseId": "uc-bookings",
+          "label": "Bookings",
+          "text": "Venue times, walkthroughs and setup slots clash. A confirmation and a reminder are drafted, and awkward changes go to your team."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "The same \"is this date free?\" and run-of-show questions arrive all week. Replies are drafted from answers you have approved."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Deposits and outstanding balances are followed up from a list. A polite reminder is drafted, and you approve it."
+        }
+      ],
+      "disclaimer": "This is for event planners and production teams."
+    },
+    {
+      "id": "travel",
+      "label": "Travel agents and tour operators",
+      "kind": "edge",
+      "groupId": "group-people-lifestyle",
+      "scene": "Trips are built from enquiries, quotes and documents. The week still disappears into follow-up.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-quotes",
+        "uc-bookings",
+        "uc-documents",
+        "uc-inbox",
+        "uc-invoices"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A trip request sits in WhatsApp or email until someone is free. Requests go into one list, and a first reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "An itinerary should become a quote from your rates, but it goes out late. One quote type is drafted, and open quotes are tracked. You check the numbers and send."
+        },
+        {
+          "useCaseId": "uc-bookings",
+          "label": "Bookings",
+          "text": "Departures, consultations and deadlines clash. A confirmation and a reminder are drafted, and awkward cases go to your team."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Passports, visas, proofs of payment or travel packs are chased by hand. One checklist shows what is still outstanding."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "The same \"what is included?\" and date questions arrive all week. Replies are drafted from answers you have approved."
+        }
+      ]
+    },
+    {
+      "id": "retail",
+      "label": "Retail and local stores",
+      "kind": "edge",
+      "groupId": "group-retail-commerce",
+      "scene": "The floor is busy. Enquiries, orders and unpaid accounts still sit in a shared phone.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-inbox",
+        "uc-invoices",
+        "uc-quotes",
+        "uc-content"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "\"Do you have this in stock?\" sits in WhatsApp until closing time. Requests go into one list, and a first reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "The same hours, stock and \"can you deliver?\" questions arrive all day. Replies are drafted from answers you have approved."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "A bulk or special-order request should become a quote from your prices. One quote type is drafted, and you check it before it goes out."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Account customers are chased from a book. A reminder is drafted from your overdue list, and you approve it."
+        },
+        {
+          "useCaseId": "uc-content",
+          "label": "Content drafts",
+          "text": "You already have product photos, but posts go out late. Drafts can be prepared from your own pictures, and you approve them first."
+        }
+      ]
+    },
+    {
+      "id": "ecommerce",
+      "label": "E-commerce and online stores",
+      "kind": "edge",
+      "groupId": "group-retail-commerce",
+      "scene": "Orders arrive. The leaks show up as unanswered questions, missing details and late follow-up.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-inbox",
+        "uc-invoices",
+        "uc-documents",
+        "uc-content"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "\"Where is my order?\" and pre-sale questions sit in email and chat. Requests go into one list, and a first reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "The same shipping, size and \"is this in stock?\" questions arrive all day. Replies are drafted from answers you have approved, and the rest goes to a person."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Returns, proofs of payment or missing order details are chased by hand. One checklist shows what is still outstanding."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Unpaid orders or wholesale accounts are followed up from a list. A reminder is drafted, and you approve it."
+        },
+        {
+          "useCaseId": "uc-content",
+          "label": "Content drafts",
+          "text": "You already have product photos and descriptions, but posts go out late. Drafts are prepared from your own material, and you approve them before anything is published."
+        }
+      ]
+    },
+    {
+      "id": "car-sales",
+      "label": "Independent car sales",
+      "kind": "edge",
+      "groupId": "group-retail-commerce",
+      "scene": "The next sale often depends on who answers \"is this still available?\" first, and on whether the viewing actually happens.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-quotes",
+        "uc-documents",
+        "uc-bookings",
+        "uc-inbox"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "That first message sits in WhatsApp, and another dealer answers sooner. Site, WhatsApp and listing enquiries go into one list, and a first reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-bookings",
+          "label": "Bookings",
+          "text": "Test drives and viewings are arranged in a chat, then forgotten. A request is captured, a confirmation and a reminder are drafted, and clashes are flagged."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes and price follow-up",
+          "text": "A price or trade-in question is not followed up. A reply is drafted from wording and figures you have approved. You check and send."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Deal files, identity copies and signed papers are chased across inboxes. One checklist shows what is still outstanding. Credit and deal decisions stay with your team."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "After-sale questions pile up on a shared phone. Replies are drafted from answers you have approved, and the rest goes to a person."
+        }
+      ],
+      "disclaimer": "This is for independent dealerships and used-car lots, not for vehicle manufacturers."
+    },
+    {
+      "id": "logistics",
+      "label": "Logistics and field service",
+      "kind": "common",
+      "groupId": "group-movement-supply",
+      "scene": "The work is on the road. The gaps show up as missing details, late updates and late invoices.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-quotes",
+        "uc-invoices",
+        "uc-handovers",
+        "uc-reports"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A collection request arrives on WhatsApp and waits. Incoming requests go into one list, and a first reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "A load or route request should become a quote from your rates. One quote type is drafted, and open quotes are tracked. You check and send."
+        },
+        {
+          "useCaseId": "uc-handovers",
+          "label": "Job handovers",
+          "text": "A driver leaves without a complete address, a proof of delivery, or a special instruction. Required details are checked, status is tracked for one job type, and proof is kept in one place. Live routing and dispatch are a later build."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Delivered jobs are billed late, then chased late. Overdue accounts are flagged and a reminder is drafted. You approve it."
+        },
+        {
+          "useCaseId": "uc-reports",
+          "label": "Weekly report",
+          "text": "Late jobs are only visible once a customer complains. A weekly exception summary can be drafted from the records you already keep, for you to check."
+        }
+      ]
+    },
+    {
+      "id": "creative-arts",
+      "label": "Creative and performing arts",
+      "kind": "edge",
+      "groupId": "group-creative-digital",
+      "scene": "The brief, the booking or the commission arrives on WhatsApp. The week then disappears into quotes, confirmations and unpaid invoices.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-quotes",
+        "uc-invoices",
+        "uc-bookings",
+        "uc-inbox",
+        "uc-content"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A request for a session, a booking or a commission sits in a thread. Incoming requests go into one list, and a first reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "A brief should become a quote from your rates, but it goes out late. One quote type is drafted from your approved list, and open quotes are tracked. You check the numbers and send."
+        },
+        {
+          "useCaseId": "uc-bookings",
+          "label": "Bookings",
+          "text": "Studio time, performances, sittings or installs are arranged in a chat, then clash. A request is captured, a confirmation and a reminder are drafted, and awkward cases go to your team."
+        },
+        {
+          "useCaseId": "uc-content",
+          "label": "Content drafts",
+          "text": "You already have photos, clips or finished work, but posts go out late. Drafts can be prepared from your own material, and you approve them before anything is published."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Finished work waits to be invoiced, then waits to be chased. A reminder is drafted from your overdue list, and you approve it."
+        }
+      ],
+      "disclaimer": "This is for studios, galleries, music and production teams, events, performers, photographers and design businesses. The work is enquiries, bookings, quotes, invoices, content and inbox triage, not creative direction."
+    },
+    {
+      "id": "telecom",
+      "label": "Telecom and ISP resellers",
+      "kind": "edge",
+      "groupId": "group-creative-digital",
+      "scene": "Sign-ups, support questions and unpaid accounts should be routine. They still sit in a shared inbox.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-quotes",
+        "uc-inbox",
+        "uc-documents",
+        "uc-invoices"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A new connection or upgrade request waits in WhatsApp or email. Requests go into one list, and a first reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "A package or install request should become a quote from your price list. One quote type is drafted, and you check it before it goes out."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "The same \"is it down?\" and \"when will it be installed?\" questions arrive all day. Replies are drafted from answers you have approved, and faults that need a person are passed on with the context intact."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Identity checks, wayleaves or signed forms are chased by hand. One checklist shows what is still outstanding."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Monthly accounts are followed up from a list. A polite reminder is drafted, and you approve it."
+        }
+      ],
+      "disclaimer": "This is for independent resellers and small ISPs, not for national operators."
+    },
+    {
+      "id": "media",
+      "label": "Media and publishing",
+      "kind": "edge",
+      "groupId": "group-creative-digital",
+      "scene": "The work is to publish. The leaks are unanswered briefs, a crowded inbox and invoices that wait.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-inbox",
+        "uc-content",
+        "uc-invoices",
+        "uc-quotes"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A brief or an advertising request sits until someone opens it. Requests go into one list, and a first reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "The same deadline and \"when is this out?\" questions arrive all week. Replies are drafted from answers you have approved, and the rest goes to a person."
+        },
+        {
+          "useCaseId": "uc-content",
+          "label": "Content drafts",
+          "text": "You already have copy and pictures, but approvals run late. Drafts can be prepared from your own material, and you approve them before anything is published."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "A campaign or a print request should become a quote from your rates. One quote type is drafted, and you check the numbers."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Finished work waits to be invoiced, then waits to be paid. A reminder is drafted from your overdue list, and you approve it."
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "label": "Security companies",
+      "kind": "edge",
+      "groupId": "group-security",
+      "scene": "Sites, shifts and monthly invoices should be predictable. The gaps show up in reports, expired documents and unpaid accounts.",
+      "useCaseIds": [
+        "uc-quotes",
+        "uc-invoices",
+        "uc-documents",
+        "uc-handovers",
+        "uc-reports",
+        "uc-tenders"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "A site visit or a guarding request should become a quote. One quote type is drafted from your approved rates, and open quotes are tracked. You check and send."
+        },
+        {
+          "useCaseId": "uc-handovers",
+          "label": "Job handovers",
+          "text": "Shift reports, incidents and \"who is on site\" live in a group chat. Required information is checked, status is tracked for one site or job type, and proof is kept in one place."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Contracts, certificates and site instructions expire or go missing. A checklist and date reminders show the gaps."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Monthly invoices are chased by hand. A reminder is drafted from your overdue list, and you approve it."
+        },
+        {
+          "useCaseId": "uc-tenders",
+          "label": "Tender admin",
+          "text": "Estate and public tenders have deadlines and document lists that are easy to miss. The sources you already use can be watched, and the team reminded. Your team still writes the bid."
+        }
+      ]
+    },
+    {
+      "id": "agriculture",
+      "label": "Agriculture and agri-business",
+      "kind": "edge",
+      "groupId": "group-agriculture",
+      "scene": "Orders, deliveries and season paperwork should be routine. Follow-up still depends on who saw the message.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-quotes",
+        "uc-invoices",
+        "uc-documents",
+        "uc-handovers"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A stock or service request sits in WhatsApp until someone is free. Requests go into one list, and a first reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-quotes",
+          "label": "Quotes",
+          "text": "A bulk or seasonal request should become a quote from your rates. One quote type is drafted, and open quotes are tracked. You check and send."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Permits, certificates or delivery notes are chased by hand. One checklist shows what is still outstanding."
+        },
+        {
+          "useCaseId": "uc-handovers",
+          "label": "Job handovers",
+          "text": "A delivery or a site job starts with missing details. Required information is checked, status is tracked, and proof is kept in one place."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Delivered orders are billed late, then chased late. A reminder is drafted, and you approve it."
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "label": "Education: private schools, tutors and colleges",
+      "kind": "edge",
+      "groupId": "group-education",
+      "scene": "Enrolment questions, fees and reminders should be routine. They still live in a diary and an inbox.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-bookings",
+        "uc-documents",
+        "uc-invoices",
+        "uc-inbox",
+        "uc-content"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A place or a lesson enquiry waits over the weekend. Requests are captured, tagged, and a first reply is drafted."
+        },
+        {
+          "useCaseId": "uc-bookings",
+          "label": "Bookings",
+          "text": "Trials, interviews or lessons clash, and people are not always reminded. A confirmation and a reminder are drafted, and odd requests go to your team."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Application forms, proof of payment or records are chased by hand. One checklist shows what is outstanding."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Fees and outstanding balances are followed up from a list. A polite reminder is drafted, and you approve it."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "Parents or students ask the same timetable and fee questions. Replies are drafted from answers you have approved, and the rest goes to a person."
+        }
+      ],
+      "disclaimer": "This is for private schools, tutors and colleges, not for public-school systems."
+    },
+    {
+      "id": "nonprofits",
+      "label": "Non-profits and NPOs",
+      "kind": "edge",
+      "groupId": "group-community-faith",
+      "scene": "The mission is clear. The week is lost to enquiries, outstanding documents and reports compiled by hand.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-documents",
+        "uc-inbox",
+        "uc-reports",
+        "uc-invoices"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A donor, beneficiary or partner message sits until someone is free. Requests go into one list, and a first reply is drafted from wording you have approved."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Registration packs, reports or outstanding information are chased by hand. One checklist shows what is missing."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "The same \"how do I apply?\" and hours questions arrive all week. Replies are drafted from answers you have approved, and the rest goes to a person."
+        },
+        {
+          "useCaseId": "uc-reports",
+          "label": "Weekly report",
+          "text": "A director spends the start of the week compiling a status summary. A draft is prepared from the records you already keep, and you check it before it is shared."
+        },
+        {
+          "useCaseId": "uc-invoices",
+          "label": "Invoice reminders",
+          "text": "Fees, pledges or outstanding invoices are followed up from a list. A polite reminder is drafted, and you approve it."
+        }
+      ],
+      "disclaimer": "We do not promise that this will win grants or funding."
+    },
+    {
+      "id": "churches",
+      "label": "Churches and religious organisations",
+      "kind": "edge",
+      "groupId": "group-community-faith",
+      "scene": "Services, meetings and community questions should be easy to follow. The admin still lives in a group chat.",
+      "useCaseIds": [
+        "uc-enquiries",
+        "uc-bookings",
+        "uc-documents",
+        "uc-inbox",
+        "uc-content"
+      ],
+      "lines": [
+        {
+          "useCaseId": "uc-enquiries",
+          "label": "Enquiries",
+          "text": "A booking or a first-time question sits in WhatsApp. Requests go into one list, and a first reply is drafted for you to send."
+        },
+        {
+          "useCaseId": "uc-bookings",
+          "label": "Bookings",
+          "text": "Hall, counselling or event slots are arranged in a chat, then clash. A confirmation and a reminder are drafted, and awkward cases go to a person."
+        },
+        {
+          "useCaseId": "uc-documents",
+          "label": "Documents",
+          "text": "Forms, registers or outstanding information are chased by hand. One checklist shows what is missing."
+        },
+        {
+          "useCaseId": "uc-inbox",
+          "label": "Shared inbox",
+          "text": "The same times, directions and \"who do I speak to?\" questions arrive all week. Replies are drafted from answers you have approved."
+        },
+        {
+          "useCaseId": "uc-content",
+          "label": "Content drafts",
+          "text": "You already have notices and photos, but posts go out late. Drafts can be prepared from your own material, and you approve them before anything is published."
+        }
+      ]
+    }
+  ],
+  "fullSuite": {
+    "id": "full-suite",
+    "label": "The full set, for any business",
+    "scene": "Most businesses do the same core work, even when the industry label is different.",
+    "body": [
+      "If your field is not listed, start here. The uses above are the same building blocks.",
+      "Most businesses are still chasing enquiries, quotes and paperwork by hand.",
+      "A full set means looking at more than one of those workflows together, on the tools you already use, with your team still approving customer messages, payments and important decisions. The aim is less admin work, not a new system you have to learn from scratch.",
+      "If an existing feature already solves the problem, that is the honest answer."
+    ],
+    "useCaseIds": [
+      "uc-enquiries",
+      "uc-quotes",
+      "uc-invoices",
+      "uc-documents",
+      "uc-bookings",
+      "uc-inbox",
+      "uc-handovers",
+      "uc-reports",
+      "uc-tenders",
+      "uc-content"
+    ]
+  },
+  "evidence": {
+    "intro": "These figures come from Xero surveys of South African small businesses. They describe those surveyed businesses, not App Pro Guy clients or results.",
+    "items": [
+      {
+        "text": "A 2025 Xero survey of South African small businesses found that 46% were struggling with late payments.",
+        "sourceLabel": "Xero and KLA, The State of South African Small Business 2025 (414 businesses, 7 to 20 March 2025)",
+        "url": "https://brandfolder.xero.com/NE531UQB/at/6t2nhc3k4fqwnc8x7twr25/Xero_South_Africa_State_of_Small_Business_report_2025.pdf"
+      },
+      {
+        "text": "In Xero's 2026 survey of South African small businesses, 56% wanted more support to understand how AI fits their operations.",
+        "sourceLabel": "Xero media release, 16 April 2026 (427 businesses, January to February 2026)",
+        "url": "https://www.xero.com/za/media-releases/state-of-south-african-small-business-2026/"
+      },
+      {
+        "text": "The same 2025 survey found that 28% are spending more than an average of 10 hours a week chasing late payments.",
+        "sourceLabel": "The same 2025 report, page 3",
+        "url": "https://brandfolder.xero.com/NE531UQB/at/6t2nhc3k4fqwnc8x7twr25/Xero_South_Africa_State_of_Small_Business_report_2025.pdf"
+      }
+    ]
+  },
+  "closing": {
+    "id": "workflow-audit",
+    "heading": "Bring one task your team keeps repeating",
+    "body": "The WhatsApp thread, the overdue list, the quote folder, or the report you build by hand. In 30 minutes we look at one workflow, where it gets stuck, and whether automation is worth it. You leave with a clear next step. This is not a full technical audit and not a promise to build.",
+    "willNot": [
+      "Medical diagnosis or treatment advice",
+      "Legal advice",
+      "Credit, hiring, or other significant decisions",
+      "Payments, salary runs, or posting invoices without a person",
+      "Threatening collections messages",
+      "Anything sent to a customer without your approval"
+    ],
+    "fit": "This is a good fit if the work repeats, someone owns the process, and the information lives in systems we can use. Staff count alone does not decide it. If an existing feature already solves it, we will tell you.",
+    "ctaLabel": "Book a free 30-minute workflow audit",
+    "ctaHref": "https://calendly.com/lufuno-appproguy/30min",
+    "ctaEvent": "workflow_audit_click"
+  },
+  "softPrompt": {
+    "afterOpens": 2,
+    "line": "If one of these workflows is eating the week, you can book a free 30-minute workflow audit.",
+    "href": "#workflow-audit"
+  }
+}
