@@ -1,6 +1,6 @@
 (function () {
-  var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var NAV = 56;
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
   var openedIds = [];
   var promptShown = false;
 
@@ -18,10 +18,10 @@
     });
   }
 
-  function scrollToEl(el) {
+  function scrollToEl(el, instant) {
     if (!el) return;
     var top = el.getBoundingClientRect().top + window.pageYOffset - NAV - 12;
-    if (prefersReduced()) {
+    if (instant || prefersReduced()) {
       window.scrollTo(0, Math.max(0, top));
     } else {
       window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
@@ -54,7 +54,7 @@
     openParentOf(el);
     closeAllFields(id);
     if (!el.open) el.setAttribute("open", "");
-    if (fromHash) scrollToEl(el);
+    if (fromHash) scrollToEl(el, true);
   }
 
   function showPrompt() {
@@ -159,7 +159,7 @@
       } else {
         el.setAttribute("open", "");
       }
-      scrollToEl(el);
+      scrollToEl(el, true);
     }
   }
 
@@ -172,6 +172,8 @@
   applyHash();
   window.addEventListener("popstate", applyHash);
   window.addEventListener("hashchange", applyHash);
+  window.addEventListener("load", function () { applyHash(); });
+  setTimeout(applyHash, 50);
 
   // Filter / search
   var search = document.getElementById("field-search");
