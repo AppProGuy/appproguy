@@ -976,43 +976,73 @@
   </div>
 </section>
 
-<!-- SOCIAL PROOF -->
-<section class="proof">
-  <div class="proof-inner">
-    <div class="proof-eyebrow">// WHAT OUR CLIENTS SAY</div>
-    <div class="proof-grid">
-      <div class="testimonial reveal">
-        <p class="tq">"We went from 3 spreadsheets and a WhatsApp group to one live dashboard. Now the whole team works from the same view."</p>
-        <div class="tauthor"><strong>Michael Jacobs</strong><span>Operations Manager, Waste Collection</span></div>
-      </div>
-      <div class="testimonial reveal">
-        <p class="tq">"My team stopped phoning me for updates. Everything they need is in the system, live and ready before the morning stand-up."</p>
-        <div class="tauthor"><strong>Pieter van der Merwe</strong><span>Owner, Fleet &amp; Logistics</span></div>
-      </div>
-      <div class="testimonial reveal">
-        <p class="tq">"The client portal alone paid for the whole system. Customers check their own invoices now instead of calling us."</p>
-        <div class="tauthor"><strong>Naledi Mokoena</strong><span>Director, Property Management</span></div>
-      </div>
-    </div>
-    <div class="proof-logos">
-      <span>Trusted by 12+ South African businesses across waste, fleet, property, and construction</span>
+<!-- CLIENT REVIEWS -->
+<section class="reviews" id="reviews" aria-labelledby="reviews-title">
+  <div class="reviews-inner">
+    <h2 class="reviews-title" id="reviews-title">Client reviews</h2>
+    <p class="reviews-lead">Reviews from our clients are on their way.</p>
+    <!--
+      To publish a review, remove the is-empty class from one slot below
+      and replace its comment with:
+
+      <blockquote>
+        <p>QUOTE</p>
+      </blockquote>
+      <figcaption>
+        <strong>NAME</strong>
+        <span>BUSINESS</span>
+      </figcaption>
+      Optional logo: <img src="PATH" alt="BUSINESS" width="" height="">
+
+      Then delete the lead line above if you no longer need it.
+    -->
+    <div class="reviews-grid">
+      <figure class="review-slot is-empty">
+        <!--
+          Slot 1
+          quote:
+          name:
+          business:
+          logo:
+        -->
+      </figure>
+      <figure class="review-slot is-empty">
+        <!--
+          Slot 2
+          quote:
+          name:
+          business:
+          logo:
+        -->
+      </figure>
+      <figure class="review-slot is-empty">
+        <!--
+          Slot 3
+          quote:
+          name:
+          business:
+          logo:
+        -->
+      </figure>
     </div>
   </div>
 </section>
 
 <style>
-  .proof{padding:80px 48px;border-top:2px solid var(--black);border-bottom:2px solid var(--black)}
-  .proof-inner{max-width:1280px;margin:0 auto}
-  .proof-eyebrow{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.3em;text-transform:uppercase;opacity:.4;margin-bottom:40px}
-  .proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
-  @media(max-width:860px){.proof-grid{grid-template-columns:1fr;gap:24px}.proof{padding:60px 20px}}
-  .testimonial{padding:32px;border:2px solid var(--black);position:relative;box-shadow:4px 4px 0 var(--black)}
-  .testimonial::before{content:'\201C';position:absolute;top:12px;left:18px;font-family:'Playfair Display',serif;font-size:48px;line-height:1;opacity:.12}
-  .tq{font-family:'Playfair Display',serif;font-size:16px;font-style:italic;line-height:1.6;font-weight:400;margin-bottom:20px}
-  .tauthor{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em}
-  .tauthor strong{display:block;font-size:12px;letter-spacing:.05em;margin-bottom:2px}
-  .tauthor span{opacity:.5}
-  .proof-logos{margin-top:40px;text-align:center;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.15em;text-transform:uppercase;opacity:.35}
+  .reviews{padding:80px 48px;border-top:2px solid var(--black);border-bottom:2px solid var(--black)}
+  .reviews-inner{max-width:1280px;margin:0 auto}
+  .reviews-title{font-family:'Playfair Display',serif;font-size:clamp(28px,3.2vw,42px);font-weight:900;letter-spacing:-.02em;line-height:1.1;margin:0 0 12px;text-align:center}
+  .reviews-lead{text-align:center;font-size:16px;line-height:1.6;opacity:.55;margin:0 0 40px}
+  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  @media(max-width:860px){.reviews-grid{grid-template-columns:1fr;gap:16px}.reviews{padding:60px 20px}.reviews-lead{margin-bottom:28px}}
+  .review-slot{margin:0;padding:32px;min-height:168px;border:2px solid var(--black);box-shadow:4px 4px 0 var(--black);background:var(--white)}
+  .review-slot.is-empty{border:1px solid var(--line);box-shadow:none;background:transparent}
+  .review-slot blockquote{margin:0 0 20px;padding:0}
+  .review-slot blockquote p{font-family:'Playfair Display',serif;font-size:16px;font-style:italic;line-height:1.6;font-weight:400;margin:0}
+  .review-slot figcaption{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em}
+  .review-slot figcaption strong{display:block;font-size:12px;letter-spacing:.05em;margin-bottom:2px}
+  .review-slot figcaption span{opacity:.5}
+  .review-slot img{display:block;max-height:36px;width:auto;margin-top:16px}
 </style>
 
 <!-- AI / ERROR STATS -->
