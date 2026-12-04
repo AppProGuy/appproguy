@@ -83,7 +83,7 @@
         setHash("#" + d.id);
         noteOpen(d.id);
         track(d.id === "full-suite" ? "field_suite_open" : "field_browser_open", d.id === "full-suite" ? "full-suite" : d.getAttribute("data-field-id") || d.id);
-        if (!prefersReduced()) scrollToEl(d.querySelector(".field-panel") || d);
+        scrollToEl(d);
       } else {
         if (location.hash === "#" + d.id) setHash("");
         if (d.id !== "full-suite") track("field_browser_close", d.getAttribute("data-field-id") || d.id);
