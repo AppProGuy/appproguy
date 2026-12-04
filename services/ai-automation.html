@@ -149,6 +149,15 @@ footer { border-top: 2px solid var(--black); padding: 48px; text-align: center; 
 </script>
 <script src="/analytics.js" defer></script>
 
+
+<style id="who-needs-ai-chrome">
+  footer{flex-wrap:wrap}
+  .f-services{flex-basis:100%;width:100%;text-align:center;margin-top:8px}
+  .f-services a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:4px 10px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;text-decoration:underline;text-underline-offset:3px;opacity:.8;color:inherit}
+  .f-services a:hover,.f-services a:focus-visible{opacity:1}
+  .nav-links a[aria-current="page"]{opacity:1}
+</style>
+
 </head>
 <body>
 
@@ -158,6 +167,7 @@ footer { border-top: 2px solid var(--black); padding: 48px; text-align: center; 
     <a href="/services/replace-excel" data-event="service_internal_link_click">Replace Excel</a>
     <a href="/services/command-centre" data-event="service_internal_link_click">Command Centre</a>
     <a href="/services/ai-automation" data-event="service_internal_link_click">AI Automation</a>
+    <a href="/who-needs-ai" data-event="who_needs_ai_nav_click">Who needs AI</a>
     <a href="/pricing" data-event="pricing_nav_click">Pricing</a>
     <a href="/local-websites" data-event="local_websites_nav_click">Local Websites</a>
     <a href="/blog">Blog</a>
@@ -256,6 +266,10 @@ footer { border-top: 2px solid var(--black); padding: 48px; text-align: center; 
 <footer>
   App Pro Guy — Bespoke AI Automation and Command Centre Software<br>
   © 2026 App Pro Guy · Muthala Marketplace (Pty) Ltd
+
+  <div class="f-services" role="navigation" aria-label="Services">
+    <a href="/who-needs-ai" data-event="who_needs_ai_footer_click">Who needs AI</a>
+  </div>
 </footer>
 
 <script>

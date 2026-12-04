@@ -42,9 +42,18 @@
 </script>
 <script src="/analytics.js" defer></script>
 
+
+<style id="who-needs-ai-chrome">
+  footer{flex-wrap:wrap}
+  .f-services{flex-basis:100%;width:100%;text-align:center;margin-top:8px}
+  .f-services a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:4px 10px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;text-decoration:underline;text-underline-offset:3px;opacity:.8;color:inherit}
+  .f-services a:hover,.f-services a:focus-visible{opacity:1}
+  .nav-links a[aria-current="page"]{opacity:1}
+</style>
+
 </head>
 <body>
-<nav><a href="/" class="logo">App Pro <em>Guy</em></a><div class="nav-right"><div class="nav-links" id="site-menu"><a href="/solutions" data-event="solutions_nav_click">Solutions</a><a href="/pricing" data-event="pricing_nav_click">Pricing</a><a href="/local-websites" data-event="local_websites_nav_click">Local Websites</a><a href="/blog">Blog</a><a href="/services/replace-excel" data-event="service_internal_link_click">Replace Excel</a><a href="/services/command-centre" data-event="service_internal_link_click">Command Centre</a><a href="/services/ai-automation" data-event="service_internal_link_click">AI Automation</a><a href="/pitch" data-event="workflow_audit_click">Pitch</a></div><a href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" class="cta" data-event="workflow_audit_click">Book Audit</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button></div></nav>
+<nav><a href="/" class="logo">App Pro <em>Guy</em></a><div class="nav-right"><div class="nav-links" id="site-menu"><a href="/solutions" data-event="solutions_nav_click">Solutions</a><a href="/pricing" data-event="pricing_nav_click">Pricing</a><a href="/local-websites" data-event="local_websites_nav_click">Local Websites</a><a href="/blog">Blog</a><a href="/services/replace-excel" data-event="service_internal_link_click">Replace Excel</a><a href="/services/command-centre" data-event="service_internal_link_click">Command Centre</a><a href="/services/ai-automation" data-event="service_internal_link_click">AI Automation</a><a href="/who-needs-ai" data-event="who_needs_ai_nav_click">Who needs AI</a><a href="/pitch" data-event="workflow_audit_click">Pitch</a></div><a href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" class="cta" data-event="workflow_audit_click">Book Audit</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button></div></nav>
 <header class="hero"><div class="wrap"><div class="crumb"><a href="/blog">Blog</a> / Phase 1</div><div class="meta">Phase 1 · Build Process · 8 min read</div><h1>The 6-8 week Phase 1 software build: <em>what actually happens.</em></h1><p class="dek">A useful first software build is not a massive software project. It is a focused operational system that replaces one painful workflow, gets used quickly, and creates the foundation for everything after it.</p></div></header>
 <main class="article"><article class="wrap">
 <p>Custom software sounds slow because many businesses have only seen two extremes: huge enterprise projects that take a year, or quick no-code prototypes that work until the first real exception appears.</p>
@@ -85,7 +94,11 @@
 <p>For workflows where AI should draft replies, chase documents, route requests or summarise reports, see <a href="/services/ai-automation" data-event="service_internal_link_click">AI Automation</a>.</p>
 <div class="cta-box"><h2>Want to define your Phase 1?</h2><p>Book a workflow audit. We will map the first useful system, the scope, and the practical path to getting it live.</p><a class="btn" href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" data-event="workflow_audit_click">Book a workflow audit</a></div>
 </article></main>
-<footer>App Pro Guy · Muthala Marketplace (Pty) Ltd</footer>
+<footer>App Pro Guy · Muthala Marketplace (Pty) Ltd
+  <div class="f-services" role="navigation" aria-label="Services">
+    <a href="/who-needs-ai" data-event="who_needs_ai_footer_click">Who needs AI</a>
+  </div>
+</footer>
 <script>document.querySelectorAll('.menu-toggle').forEach(btn=>{const menu=document.getElementById(btn.getAttribute('aria-controls'));if(!menu)return;btn.addEventListener('click',()=>{const open=menu.classList.toggle('is-open');btn.setAttribute('aria-expanded',String(open));});menu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{menu.classList.remove('is-open');btn.setAttribute('aria-expanded','false');}));});</script>
 </body>
 </html>

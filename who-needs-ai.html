@@ -44,7 +44,7 @@
   .cta:hover{background:var(--lime);color:var(--black)}
   .menu-toggle{display:none;align-items:center;justify-content:center;border:1px solid var(--black);background:var(--white);color:var(--black);padding:9px 12px;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.2em;text-transform:uppercase;box-shadow:3px 3px 0 var(--black);cursor:pointer}
   .menu-toggle:hover{background:var(--lime)}
-  @media(max-width:860px){nav{padding:0 20px}.nav-right{gap:12px}.menu-toggle{display:inline-flex}.nav-links{display:none;position:absolute;top:56px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--white);border-bottom:2px solid var(--black);padding:14px 20px;box-shadow:0 8px 0 rgba(8,8,8,.12)}.nav-links.is-open{display:flex}.nav-links a{padding:14px 0;border-bottom:1px solid var(--line);opacity:1}.nav-links a:last-child{border-bottom:0}.cta{padding:9px 14px}}
+  @media(max-width:1200px){nav{padding:0 20px}.nav-right{gap:12px}.menu-toggle{display:inline-flex}.nav-links{display:none;position:absolute;top:56px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--white);border-bottom:2px solid var(--black);padding:14px 20px;box-shadow:0 8px 0 rgba(8,8,8,.12)}.nav-links.is-open{display:flex}.nav-links a{padding:14px 0;border-bottom:1px solid var(--line);opacity:1}.nav-links a:last-child{border-bottom:0}.cta{padding:9px 14px}}
   main{padding:96px 48px 80px;max-width:1100px;margin:0 auto}
   @media(max-width:860px){main{padding:88px 20px 60px}}
   .eyebrow{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.35em;text-transform:uppercase;margin-bottom:22px;opacity:.6}
@@ -109,6 +109,15 @@
   @media(max-width:860px){footer{padding:24px 20px;flex-direction:column;gap:14px;text-align:center}.f-right{text-align:center}}
   /* JS-off: everything stays open via the open attribute in the markup. */
 </style>
+
+<style id="who-needs-ai-chrome">
+  footer{flex-wrap:wrap}
+  .f-services{flex-basis:100%;width:100%;text-align:center;margin-top:8px}
+  .f-services a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:4px 10px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;text-decoration:underline;text-underline-offset:3px;opacity:.8;color:inherit}
+  .f-services a:hover,.f-services a:focus-visible{opacity:1}
+  .nav-links a[aria-current="page"]{opacity:1}
+</style>
+
 </head>
 <body>
 <nav>
@@ -118,6 +127,7 @@
       <a href="/#showcase">The Shift</a>
       <a href="/solutions" data-event="solutions_nav_click">Solutions</a>
       <a href="/services/ai-automation" data-event="service_internal_link_click">AI Automation</a>
+      <a href="/who-needs-ai" data-event="who_needs_ai_nav_click" aria-current="page">Who needs AI</a>
       <a href="/blog">Blog</a>
       <a href="/#why">Why APG</a>
       <a href="/pricing" data-event="pricing_nav_click">Pricing</a>
@@ -811,6 +821,10 @@
   <div class="f-logo">App Pro Guy</div>
   <div class="f-mid">Custom Software, AI Automation and Command Centre Systems</div>
   <div class="f-right">© 2026 App Pro Guy<br>Muthala Marketplace (Pty) Ltd</div>
+
+  <div class="f-services" role="navigation" aria-label="Services">
+    <a href="/who-needs-ai" data-event="who_needs_ai_footer_click">Who needs AI</a>
+  </div>
 </footer>
 <script src="/who-needs-ai.js" defer></script>
 </body>

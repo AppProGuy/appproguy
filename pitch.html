@@ -213,6 +213,15 @@
 </script>
 <script src="/analytics.js" defer></script>
 
+
+<style id="who-needs-ai-chrome">
+  footer{flex-wrap:wrap}
+  .f-services{flex-basis:100%;width:100%;text-align:center;margin-top:8px}
+  .f-services a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:4px 10px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;text-decoration:underline;text-underline-offset:3px;opacity:.8;color:inherit}
+  .f-services a:hover,.f-services a:focus-visible{opacity:1}
+  .nav-links a[aria-current="page"]{opacity:1}
+</style>
+
 </head>
 <body>
 
@@ -222,6 +231,7 @@
     <div class="nav-links" id="site-menu">
       <a href="/">Home</a>
       <a href="/solutions" data-event="solutions_nav_click">Solutions</a>
+      <a href="/who-needs-ai" data-event="who_needs_ai_nav_click">Who needs AI</a>
       <a href="/pricing" data-event="pricing_nav_click">Pricing</a>
       <a href="/local-websites" data-event="local_websites_nav_click">Local Websites</a>
       <a href="/blog">Blog</a>
@@ -392,6 +402,10 @@
   <div class="footer-logo">App Pro Guy</div>
   <div class="footer-mid">Custom Software, AI Automation and Command Centre Systems</div>
   <div class="footer-right">© 2026 App Pro Guy<br>Muthala Marketplace (Pty) Ltd</div>
+
+  <div class="f-services" role="navigation" aria-label="Services">
+    <a href="/who-needs-ai" data-event="who_needs_ai_footer_click">Who needs AI</a>
+  </div>
 </footer>
 
 <script>
