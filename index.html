@@ -36,7 +36,7 @@
   .cta:hover{background:transparent;color:var(--black)}
   .menu-toggle{display:none;align-items:center;justify-content:center;border:1px solid var(--black);background:var(--white);color:var(--black);padding:9px 12px;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.2em;text-transform:uppercase;box-shadow:3px 3px 0 var(--black);cursor:pointer}
   .menu-toggle:hover{background:var(--lime)}
-  @media(max-width:1200px){nav{padding:0 20px}.nav-right{gap:12px}.menu-toggle{display:inline-flex}.nav-links{display:none;position:absolute;top:56px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--white);border-bottom:2px solid var(--black);padding:14px 20px;box-shadow:0 8px 0 rgba(8,8,8,.12)}.nav-links.is-open{display:flex}.nav-links a{padding:14px 0;border-bottom:1px solid var(--line);opacity:1}.nav-links a:last-child{border-bottom:0}.cta{padding:9px 14px}}
+  @media(max-width:860px){nav{padding:0 20px}.nav-right{gap:12px}.menu-toggle{display:inline-flex}.nav-links{display:none;position:absolute;top:56px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--white);border-bottom:2px solid var(--black);padding:14px 20px;box-shadow:0 8px 0 rgba(8,8,8,.12)}.nav-links.is-open{display:flex}.nav-links a{padding:14px 0;border-bottom:1px solid var(--line);opacity:1}.nav-links a:last-child{border-bottom:0}.cta{padding:9px 14px}}
 
   .hero{padding:130px 48px 40px;border-bottom:2px solid var(--black);position:relative;overflow:hidden;background:linear-gradient(135deg,rgba(184,255,92,.16),rgba(92,240,255,.05) 36%,transparent 58%),var(--white)}
   .hero::before{content:'';position:absolute;top:56px;bottom:0;left:-14vw;width:44vw;background:linear-gradient(180deg,rgba(8,8,8,.1),rgba(8,8,8,0));transform:skewX(-12deg);pointer-events:none}
@@ -549,15 +549,11 @@
   <a href="/" class="logo">App Pro <em>Guy</em></a>
   <div class="nav-right">
     <div class="nav-links" id="site-menu">
-      <a href="#showcase">The Shift</a>
-      <a href="/solutions" data-event="solutions_nav_click">Solutions</a>
-      <a href="/services/ai-automation" data-event="service_internal_link_click">AI Automation</a>
       <a href="/who-needs-ai" data-event="who_needs_ai_nav_click">Who needs AI</a>
+      <a href="/solutions" data-event="solutions_nav_click">Solutions</a>
       <a href="/blog">Blog</a>
-      <a href="#why">Why APG</a>
+      <a href="/local-websites" data-event="local_websites_nav_click">Portfolio</a>
       <a href="/pricing" data-event="pricing_nav_click">Pricing</a>
-      <a href="/local-websites" data-event="local_websites_nav_click">Local Websites</a>
-      <a href="/pitch" data-event="workflow_audit_click">Pitch</a>
     </div>
     <a href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" class="cta" data-event="workflow_audit_click">Book Audit</a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
