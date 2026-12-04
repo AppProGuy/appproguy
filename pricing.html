@@ -1,18 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-currency="zar">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pricing for Websites, Software and AI Automation | App Pro Guy</title>
-<meta name="description" content="Clear starting prices for App Pro Guy websites, business tools, AI automation, Business OS systems and ongoing support for South African businesses.">
-<meta property="og:title" content="Pricing for Websites, Software and AI Automation | App Pro Guy">
-<meta property="og:description" content="Clear starting prices for websites, business tools, AI automation, Business OS systems and ongoing support.">
+<title>Pricing for Websites, Google Visibility and Software | App Pro Guy</title>
+<meta name="description" content="Clear prices for App Pro Guy websites, Google and AI search, photos and video, hosting and custom software. Book a free 30-minute workflow audit.">
+<meta property="og:title" content="Pricing for Websites, Google Visibility and Software | App Pro Guy">
+<meta property="og:description" content="Clear prices for websites, Google and AI search, photos and video, hosting and custom software.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.appproguy.com/pricing">
 <meta property="og:site_name" content="App Pro Guy">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Pricing for Websites, Software and AI Automation | App Pro Guy">
-<meta name="twitter:description" content="Clear starting prices for websites, business tools, AI automation, Business OS systems and ongoing support.">
+<meta name="twitter:title" content="Pricing for Websites, Google Visibility and Software | App Pro Guy">
+<meta name="twitter:description" content="Clear prices for websites, Google and AI search, photos and video, hosting and custom software.">
 <link rel="canonical" href="https://www.appproguy.com/pricing">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
@@ -62,7 +62,7 @@
   @media(max-width:520px){.price-note,.card,.addon,.wide-card,.process-card{box-shadow:4px 4px 0 var(--black)}.wide-card.dark-card{box-shadow:4px 4px 0 var(--lime)}}
   .price-note strong{display:block;font-size:10px;letter-spacing:.24em;text-transform:uppercase;margin-bottom:12px}
   .price-note p{font-size:14px;line-height:1.65;color:var(--muted)}
-  @media(max-width:900px){.hero{padding:100px 20px 52px}.hero-inner{grid-template-columns:1fr;gap:30px}.btn{width:100%}.price-note{max-width:none}h1{font-size:clamp(34px,10vw,46px);max-width:100%}.section-intro{font-size:15px}}
+  @media(max-width:900px){.hero{padding:100px 20px 52px}.hero-inner{grid-template-columns:1fr;gap:30px}.btn{width:100%}.price-note{max-width:none}h1{font-size:clamp(34px,10vw,46px);max-width:100%;letter-spacing:-.03em}h1 em{-webkit-text-stroke:1.5px var(--black);letter-spacing:-.02em;word-spacing:.1em}h2{max-width:100%}h2 em{display:block;-webkit-text-stroke:1.5px var(--black);letter-spacing:-.02em;word-spacing:.08em}.section-intro{font-size:15px}.card-top{flex-wrap:wrap}.badge{order:-1}}
 
   .section{padding:86px 48px;border-bottom:2px solid var(--black)}
   .section.dark{background:var(--black);color:var(--white)}
@@ -78,7 +78,8 @@
 
   .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
   .cards.two{grid-template-columns:1fr 1fr}
-  .card{position:relative;background:var(--white);color:var(--black);border:2px solid var(--black);box-shadow:7px 7px 0 var(--black);padding:26px;display:flex;flex-direction:column;min-height:100%}
+  .cards{align-items:stretch}
+  .card{position:relative;background:var(--white);color:var(--black);border:2px solid var(--black);box-shadow:7px 7px 0 var(--black);padding:26px;display:flex;flex-direction:column;height:100%;min-height:100%}
   .dark .card{border-color:rgba(247,246,242,.22);box-shadow:7px 7px 0 rgba(184,255,92,.25)}
   .card.flagship{background:linear-gradient(145deg,#0a0a0a,#151515);color:var(--white);border-color:var(--lime);box-shadow:9px 9px 0 var(--lime);overflow:hidden}
   .card.flagship::before{content:'';position:absolute;inset:-30% -10% auto auto;width:220px;height:220px;border-radius:50%;background:rgba(184,255,92,.18);filter:blur(10px)}
@@ -145,6 +146,21 @@
   footer{padding:32px 48px;display:flex;justify-content:space-between;align-items:center;border-top:2px solid var(--black);font-size:10px;letter-spacing:.1em}
   .f-logo{font-family:'Playfair Display',serif;font-weight:900;font-size:16px}.f-mid{opacity:.4;text-align:center;flex:1}.f-right{text-align:right;opacity:.4;line-height:1.5}
   @media(max-width:860px){footer{flex-direction:column;gap:12px;padding:24px 20px;text-align:center}.f-right{text-align:center}}
+
+  /* Pricing page 4 Dec 2026: currency toggle and recommended layout */
+  .currency-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:8px}
+  .currency-toggle{display:inline-flex;border:2px solid var(--black);box-shadow:4px 4px 0 var(--black);background:var(--white)}
+  .currency-toggle button{appearance:none;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.16em;text-transform:uppercase;padding:11px 16px;border:0;background:transparent;color:var(--black);cursor:pointer}
+  .currency-toggle button+button{border-left:2px solid var(--black)}
+  .currency-toggle button[aria-pressed="true"]{background:var(--black);color:var(--white)}
+  .cards.packages{grid-template-columns:1fr 1fr}
+  @media(max-width:980px){.cards.packages{grid-template-columns:1fr}}
+  .hosting-card{border:2px solid var(--black);box-shadow:7px 7px 0 var(--black);background:var(--white);padding:28px 32px;display:grid;grid-template-columns:minmax(0,1.2fr) auto;gap:24px;align-items:center}
+  .hosting-card .price{margin:0}
+  @media(max-width:720px){.hosting-card{grid-template-columns:1fr}.hosting-card .btn{width:100%}}
+  .zar-only-note{font-size:11px;line-height:1.5;color:rgba(8,8,8,.55);margin-top:-8px;margin-bottom:14px}
+  html[data-currency="zar"] .usd-only{display:none}
+  html[data-currency="usd"] .zar-only{display:none}
 </style>
 <script type="application/ld+json">
 {
@@ -152,11 +168,19 @@
   "@type": "OfferCatalog",
   "name": "App Pro Guy Pricing",
   "url": "https://www.appproguy.com/pricing",
-  "description": "Starting prices for websites, business tools, AI automation, Business OS systems and ongoing support.",
+  "description": "Prices for websites, Google and AI search, photos and video, hosting and custom software.",
   "itemListElement": [
-    { "@type": "Offer", "name": "Single-Page Website", "price": "3500", "priceCurrency": "ZAR", "description": "Design and build of one responsive webpage." },
-    { "@type": "Offer", "name": "Business Website", "price": "6000", "priceCurrency": "ZAR", "description": "A multi-page business website for services, company information and contact details." },
-    { "@type": "Offer", "name": "Business OS", "price": "25000", "priceCurrency": "ZAR", "description": "Custom software built around how a business works." }
+    { "@type": "Offer", "name": "Website", "price": "6000", "priceCurrency": "ZAR", "description": "One-page landing site, with copy and design. Google profile setup is not included." },
+    { "@type": "Offer", "name": "Get found on Google and AI search", "price": "9500", "priceCurrency": "ZAR", "description": "Full website scope, pages, copy, design and Google profile setup. R2,500 a month maintenance." },
+    { "@type": "Offer", "name": "Website plus shoot", "price": "15000", "priceCurrency": "ZAR", "description": "The one-page website plus a half-day photos and video shoot." },
+    { "@type": "Offer", "name": "Google tier plus shoot", "price": "20000", "priceCurrency": "ZAR", "description": "The Get found package plus a half-day photos and video shoot. R2,500 a month maintenance." },
+    { "@type": "Offer", "name": "Photos and video add-on", "price": "4500", "priceCurrency": "ZAR", "description": "Half-day shoot, up to 3 hours on site, 15 to 20 edited photos, one 30 to 60 second promo video." },
+    { "@type": "Offer", "name": "Bigger video package", "priceCurrency": "ZAR", "description": "3 or 4 reels or a longer video.", "priceSpecification": { "@type": "PriceSpecification", "minPrice": "7500", "maxPrice": "9000", "priceCurrency": "ZAR" } },
+    { "@type": "Offer", "name": "Hosting", "price": "500", "priceCurrency": "ZAR", "description": "Monthly hosting, billed from the month after the site launches.", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "500", "priceCurrency": "ZAR", "unitText": "MONTH" } },
+    { "@type": "Offer", "name": "Custom software Starter", "price": "4500", "priceCurrency": "ZAR", "description": "Monthly custom software tier. Build cost quoted on request.", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "4500", "priceCurrency": "ZAR", "unitText": "MONTH" } },
+    { "@type": "Offer", "name": "Custom software Standard", "price": "6500", "priceCurrency": "ZAR", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "6500", "priceCurrency": "ZAR", "unitText": "MONTH" } },
+    { "@type": "Offer", "name": "Custom software Growth", "price": "12500", "priceCurrency": "ZAR", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "12500", "priceCurrency": "ZAR", "unitText": "MONTH" } },
+    { "@type": "Offer", "name": "Custom software Enterprise", "price": "20000", "priceCurrency": "ZAR", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "20000", "priceCurrency": "ZAR", "unitText": "MONTH" } }
   ],
   "provider": {
     "@type": "Organization",
@@ -204,7 +228,7 @@
       <a href="/solutions" data-event="solutions_nav_click">Solutions</a>
       <a href="/blog">Blog</a>
       <a href="/local-websites" data-event="local_websites_nav_click">Portfolio</a>
-      <a href="/pricing" data-event="pricing_nav_click" class="active">Pricing</a>
+      <a href="/pricing" data-event="pricing_nav_click" class="active" aria-current="page">Pricing</a>
     </div>
     <a href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" class="cta" data-event="workflow_audit_click">Book Call</a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
@@ -214,168 +238,186 @@
 <header class="hero">
   <div class="hero-inner">
     <div>
-      <div class="eyebrow">Pricing · Websites · Software · AI</div>
-      <h1>Simple software.<br><em>Clear pricing.</em></h1>
-      <p class="hero-sub">Start with a website, add the business tools you need, or let us build a complete system around how your company works.</p>
-      <p class="hero-small">No confusing tech talk. We'll help you figure out what your business actually needs.</p>
+      <div class="eyebrow">Pricing</div>
+      <h1>Clear prices.<br><em>Ready to book.</em></h1>
+      <p class="hero-sub">Website, Google visibility, photos and video, hosting and custom software for South African businesses. International clients can switch the prices to US dollars.</p>
       <div class="hero-actions">
-        <a class="btn primary" href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" data-event="workflow_audit_click">Book a Free Discovery Call</a>
-        <a class="btn secondary" href="mailto:admin@appproguy.com?subject=App%20Pro%20Guy%20quote%20request" data-event="email_click">Get a Quote</a>
+        <a class="btn primary" href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" data-event="workflow_audit_click">Book a free 30-minute workflow audit</a>
       </div>
     </div>
-    <aside class="price-note" aria-label="Pricing note">
-      <strong>Start small, grow the system</strong>
-      <p>Begin with a clean website, add quotes, invoices, bookings or WhatsApp later, then move into AI automation or a full Business OS when the business is ready.</p>
+    <aside class="price-note" aria-label="Choose a currency">
+      <strong>Choose a currency</strong>
+      <p>South African rand is the default. Switch to US dollars if you are booking from abroad.</p>
+      <div class="currency-toggle" role="group" aria-label="Price currency">
+        <button type="button" data-currency="zar" aria-pressed="true">South Africa (R)</button>
+        <button type="button" data-currency="usd" aria-pressed="false">International ($)</button>
+      </div>
     </aside>
   </div>
 </header>
 
-<section class="section" id="websites">
+<section class="section" id="packages">
   <div class="section-inner">
     <div class="section-head">
-      <div><div class="kicker">Step 01</div><h2>Websites</h2></div>
-      <p class="section-intro">Professional websites built for real businesses - fast, mobile-friendly and easy for your customers to use. Each website package is a once-off build fee plus a monthly fee that includes your domain, hosting and security.</p>
+      <div><div class="kicker">Website and search</div><h2>Packages you can<br><em>book today.</em></h2></div>
+      <p class="section-intro">The recommended package is Get found on Google and AI search. It includes the full website and a Google profile setup. Hosting is billed separately, starting the month after the site launches.</p>
+    </div>
+    <div class="cards packages">
+      <article class="card">
+        <div class="card-top"><h3>Website</h3></div>
+        <div class="price"><span data-zar="R6,000" data-usd="$350">R6,000</span> <small data-zar="once-off" data-usd="once-off">once-off</small></div>
+        <p>A one-page landing site, with copy and design, that takes visitors straight to a booking path. Local clients go to WhatsApp. International clients go to email and a booking page.</p>
+        <ul class="good-for">
+          <li>One-page landing site</li>
+          <li>Copy and design included</li>
+          <li>Built to send visitors to book</li>
+          <li>A bigger or more complex site is quoted separately</li>
+          <li>Google profile setup is not included</li>
+        </ul>
+        <a class="btn primary" href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" data-event="workflow_audit_click">Book a free audit</a>
+      </article>
+      <article class="card flagship">
+        <div class="card-top"><h3>Get found on Google and AI search</h3><span class="badge">Recommended</span></div>
+        <div class="price"><span data-zar="R9,500" data-usd="$550">R9,500</span> <small><span data-zar="setup, plus R2,500 a month" data-usd="setup, plus $150 a month">setup, plus R2,500 a month</span></small></div>
+        <p>The full website, plus a Google profile setup, so people can find you on Google and in AI search.</p>
+        <ul class="good-for">
+          <li>Full website scope: pages, copy and design</li>
+          <li>Google profile setup included</li>
+          <li>Monthly maintenance keeps the work going</li>
+        </ul>
+        <a class="btn primary" href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" data-event="workflow_audit_click">Book a free audit</a>
+      </article>
+      <article class="card">
+        <div class="card-top"><h3>Website plus shoot</h3></div>
+        <div class="price"><span data-zar="R15,000" data-usd="$850">R15,000</span> <small data-zar="once-off" data-usd="once-off">once-off</small></div>
+        <p>The one-page website plus the half-day photos and video shoot.</p>
+        <ul class="good-for">
+          <li>Everything in the Website package</li>
+          <li>Up to 3 hours on site</li>
+          <li>15 to 20 edited photos</li>
+          <li>One 30 to 60 second promo video</li>
+        </ul>
+        <a class="btn primary" href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" data-event="workflow_audit_click">Book a free audit</a>
+      </article>
+      <article class="card">
+        <div class="card-top"><h3>Google tier plus shoot</h3></div>
+        <div class="price"><span data-zar="R20,000" data-usd="$1,150">R20,000</span> <small><span data-zar="setup, plus R2,500 a month" data-usd="setup, plus $150 a month">setup, plus R2,500 a month</span></small></div>
+        <p>The Get found package plus the half-day photos and video shoot.</p>
+        <ul class="good-for">
+          <li>Everything in Get found on Google and AI search</li>
+          <li>Up to 3 hours on site</li>
+          <li>15 to 20 edited photos</li>
+          <li>One 30 to 60 second promo video</li>
+          <li>Monthly maintenance still applies</li>
+        </ul>
+        <a class="btn primary" href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" data-event="workflow_audit_click">Book a free audit</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="photos-and-video" style="background:var(--cream)">
+  <div class="section-inner">
+    <div class="section-head">
+      <div><div class="kicker">Add-ons</div><h2>Photos and <em>video.</em></h2></div>
+      <p class="section-intro">Add a shoot to a website or Get found package, or book one on its own. These two add-ons are priced in rand only.</p>
+    </div>
+    <div class="cards two">
+      <article class="card">
+        <div class="card-top"><h3>Photos and video</h3></div>
+        <div class="price">R4,500 <small>half-day shoot</small></div>
+        <p class="zar-only-note usd-only">This add-on is priced in rand.</p>
+        <p>A half-day shoot at your business.</p>
+        <ul class="good-for">
+          <li>Up to 3 hours on site</li>
+          <li>15 to 20 edited photos</li>
+          <li>One 30 to 60 second promo video</li>
+        </ul>
+        <a class="btn primary" href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" data-event="workflow_audit_click">Book a free audit</a>
+      </article>
+      <article class="card">
+        <div class="card-top"><h3>Bigger video package</h3></div>
+        <div class="price">R7,500 to R9,000 <small>quoted for the brief</small></div>
+        <p class="zar-only-note usd-only">This add-on is priced in rand.</p>
+        <p>For a larger video job than the half-day promo.</p>
+        <ul class="good-for">
+          <li>3 or 4 reels, or a longer video</li>
+          <li>Final price confirmed in the quote</li>
+        </ul>
+        <a class="btn primary" href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" data-event="workflow_audit_click">Book a free audit</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="hosting">
+  <div class="section-inner">
+    <div class="section-head">
+      <div><div class="kicker">Ongoing</div><h2>Hosting</h2></div>
+      <p class="section-intro">Hosting is billed from the month after the site launches, not on launch day.</p>
+    </div>
+    <article class="hosting-card">
+      <div>
+        <div class="price"><span data-zar="R500" data-usd="$30">R500</span> <small data-zar="a month" data-usd="a month">a month</small></div>
+        <p style="font-size:15px;line-height:1.65;color:var(--muted);margin:12px 0 0">Keeps the site online after launch. Confirmed with you before billing starts.</p>
+      </div>
+      <a class="btn primary" href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" data-event="workflow_audit_click">Book a free audit</a>
+    </article>
+  </div>
+</section>
+
+<section class="section dark" id="custom-software">
+  <div class="section-inner">
+    <div class="section-head">
+      <div><div class="kicker">Custom software</div><h2>Monthly tiers for <em>built systems.</em></h2></div>
+      <p class="section-intro">These are monthly fees for custom software. The build cost is quoted on request.</p>
     </div>
     <div class="cards four">
       <article class="card">
-        <div class="card-top"><h3>Starter</h3><span class="badge">Domain included</span></div>
-        <div class="price">R3,500 <small>once-off + R350 / month</small></div>
-        <p>A one-page site for a local business, with your domain, hosting and security covered by the monthly fee.</p>
-        <ul class="good-for">
-          <li>One-page site</li><li>WhatsApp and call button</li><li>Map and opening hours</li><li>Your real Google reviews</li><li>Domain, hosting and security</li>
-        </ul>
-        <a class="btn primary" href="/local-websites#packages" data-event="local_websites_pricing_click">See Starter</a>
+        <div class="card-top"><h3>Starter</h3></div>
+        <div class="price"><span data-zar="R4,500" data-usd="$500">R4,500</span> <small data-zar="a month" data-usd="a month">a month</small></div>
+        <p>For a first custom system that takes a repeat job off your team.</p>
+        <a class="btn primary" href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" data-event="workflow_audit_click">Book a free audit</a>
       </article>
       <article class="card">
-        <div class="card-top"><h3>Standard</h3><span class="badge">Domain included</span></div>
-        <div class="price">R4,500 <small>once-off + R500 / month</small></div>
-        <p>Everything in Starter plus bookings and local search. The monthly fee covers your domain, hosting, security and keeping the site running.</p>
-        <ul class="good-for">
-          <li>Everything in Starter</li><li>Booking link (Booksy, Fresha or Timely)</li><li>Price list</li><li>Your Google profile link fixed</li><li>Basic local SEO</li>
-        </ul>
-        <a class="btn primary" href="/local-websites#packages" data-event="local_websites_pricing_click">See Standard</a>
+        <div class="card-top"><h3>Standard</h3></div>
+        <div class="price"><span data-zar="R6,500" data-usd="$750">R6,500</span> <small data-zar="a month" data-usd="a month">a month</small></div>
+        <p>For a system that covers more of the day-to-day work.</p>
+        <a class="btn primary" href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" data-event="workflow_audit_click">Book a free audit</a>
       </article>
       <article class="card">
-        <div class="card-top"><h3>Premium</h3><span class="badge">Domain included</span></div>
-        <div class="price">R8,500 <small>once-off + R950 / month</small></div>
-        <p>Everything in Standard plus a multi-page site, enquiry forms and the Google review-reply agent. The monthly fee covers your domain, hosting, security and keeping the site running.</p>
-        <ul class="good-for">
-          <li>Everything in Standard</li><li>Services, gallery, team and FAQ pages</li><li>Enquiry forms</li><li>Google review-reply agent included</li><li>1 small update a month</li><li>Domain, hosting, security and keeping the site running</li>
-        </ul>
-        <a class="btn primary" href="/local-websites#packages" data-event="local_websites_pricing_click">See Premium</a>
+        <div class="card-top"><h3>Growth</h3></div>
+        <div class="price"><span data-zar="R12,500" data-usd="$1,200">R12,500</span> <small data-zar="a month" data-usd="a month">a month</small></div>
+        <p>For a broader system as the business grows.</p>
+        <a class="btn primary" href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" data-event="workflow_audit_click">Book a free audit</a>
       </article>
       <article class="card">
-        <div class="card-top"><h3>Large / Custom Website</h3></div>
-        <div class="price">Custom Quote</div>
-        <p>For larger websites, advanced functionality, large amounts of content or unique requirements.</p>
-        <ul class="good-for">
-          <li>Complex page structures</li><li>Special content needs</li><li>Custom sections or interactions</li><li>Room for future business tools</li>
-        </ul>
-        <a class="btn secondary" href="mailto:admin@appproguy.com?subject=Large%20custom%20website%20quote" data-event="email_click">Talk to Us</a>
+        <div class="card-top"><h3>Enterprise</h3></div>
+        <div class="price"><span data-zar="R20,000" data-usd="$2,000">R20,000</span> <small data-zar="a month" data-usd="a month">a month</small></div>
+        <p>For a larger, multi-user system. Scope is confirmed in the quote.</p>
+        <a class="btn primary" href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" data-event="workflow_audit_click">Book a free audit</a>
       </article>
     </div>
-  </div>
-</section>
-
-<section class="section" id="business-tools">
-  <div class="section-inner">
-    <div class="section-head">
-      <div><div class="kicker">Step 02</div><h2>Turn your website into a <em>business tool</em></h2></div>
-      <p class="section-intro">Your website does not have to just sit there. We can add tools that reduce admin and help you run the business.</p>
-    </div>
-    <div class="addon-grid">
-      <article class="addon"><h3>Quotes + Invoicing System</h3><div class="from">From R3,500</div><p>Create professional quotes and invoices from one place, keep customer details together and spend less time doing paperwork.</p><details><summary>Possible features</summary><ul><li>Customer database</li><li>Create quotes</li><li>Convert quotes into invoices</li><li>PDF generation</li><li>History of previous quotes and invoices</li></ul></details></article>
-      <article class="addon"><h3>Email Integration &amp; Automation</h3><div class="from">From R2,000</div><p>Let your system send the emails you normally have to remember to send yourself.</p><details><summary>Examples</summary><ul><li>Quote emails</li><li>Invoice emails</li><li>Customer confirmations</li><li>Follow-ups</li><li>Internal notifications</li></ul></details></article>
-      <article class="addon"><h3>WhatsApp Integration</h3><div class="from">From R4,000</div><p>Connect WhatsApp to your business system so customers or staff can receive important messages automatically.</p><details><summary>Examples</summary><ul><li>Customer updates</li><li>Booking confirmations</li><li>Quote notifications</li><li>Reminders</li><li>Internal alerts</li></ul></details><div class="small-note">WhatsApp pricing depends on the type of integration and any third-party messaging costs.</div></article>
-      <article class="addon"><h3>Bookings / Payments / Customer Portals</h3><div class="from">From R3,000</div><p>Add tools that allow customers to book, pay, submit information or log in to manage their account. Price depends on requirements.</p><details><summary>Possible tools</summary><ul><li>Booking requests</li><li>Payment links</li><li>Customer login areas</li><li>Information forms</li><li>Account updates</li></ul></details></article>
-    </div>
-    <div class="progression" aria-label="Service progression">
-      <div class="step">Website</div><div class="step">Business Tools</div><div class="step">AI Automation</div><div class="step strong">Business OS</div><div class="step">Enterprise</div>
-    </div>
-  </div>
-</section>
-
-<section class="section dark" id="ai-automation">
-  <div class="section-inner">
-    <div class="section-head">
-      <div><div class="kicker">Step 03</div><h2>AI-Powered Business Automation</h2></div>
-      <p class="section-intro">Use AI to reduce repetitive work, speed up admin and help your team get more done.</p>
-    </div>
-    <div class="cards two">
-      <article class="card"><div class="card-top"><h3>AI Automation</h3><span class="badge">Custom Quote</span></div><p>The goal is not to add AI for the sake of it. The goal is to save your business time and resources by helping with repeatable admin and clearer next steps.</p><ul class="good-for"><li>Reading and sorting enquiries</li><li>Drafting replies</li><li>Extracting information from documents</li><li>Creating reports</li><li>Following up with customers</li><li>Helping staff find information quickly</li><li>Connecting different parts of the business together</li></ul><a class="btn primary" href="/services/ai-automation" data-event="service_internal_link_click">Show Me What Can Be Automated</a></article>
-      <article class="card"><div class="card-top"><h3>OpenClaw Setup</h3><span class="badge">AI Agent</span></div><p>Set up a private AI command agent for reminders, briefings, follow-ups, searches and business support through chat.</p><ul class="good-for"><li>Daily business briefings</li><li>Lead follow-up support</li><li>Research and search agents</li><li>Operations reminders</li><li>Admin follow-up assistants</li></ul><a class="btn primary" href="/services/openclaw" data-event="service_internal_link_click">Explore OpenClaw</a></article>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="business-os">
-  <div class="section-inner">
-    <div class="wide-card dark-card">
-      <div>
-        <div class="kicker">Flagship System</div>
-        <h3>Business OS</h3>
-        <div class="price">Starting from R25,000</div>
-        <p>Custom software built around the way your business actually works.</p>
-        <p>Instead of forcing your business to work around five different apps, we can build one system that brings the important parts together.</p>
-        <div class="example">Imagine your customer enquiries, quotes, invoices, jobs and follow-ups all living in one place instead of being spread across WhatsApp, Excel, email and paperwork.</div>
-        <div class="hero-actions"><a class="btn primary" href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" data-event="workflow_audit_click">Book a Business OS Discovery Call</a></div>
-      </div>
-      <ul class="feature-columns">
-        <li>Customer management (CRM: one place for leads, customers and follow-ups)</li><li>Leads</li><li>Quotes</li><li>Invoices</li><li>Jobs or projects</li><li>Staff dashboards</li><li>Document management</li><li>Reporting</li><li>Email</li><li>WhatsApp</li><li>AI assistants</li><li>Automated follow-ups</li><li>Approvals</li><li>Task tracking</li><li>Custom workflows</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="enterprise">
-  <div class="section-inner">
-    <div class="wide-card">
-      <div>
-        <div class="kicker">Larger Businesses</div>
-        <h3>Enterprise</h3>
-        <div class="price">Custom Quote</div>
-        <p>For larger businesses that need more complex software, multiple departments, multiple branches, advanced integrations or company-wide systems.</p>
-        <div class="hero-actions"><a class="btn primary" href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" data-event="workflow_audit_click">Discuss Your Project</a></div>
-      </div>
-      <ul class="good-for">
-        <li>Larger teams</li><li>Multiple locations</li><li>Complex workflows</li><li>High-volume operations</li><li>Existing software integrations</li><li>Advanced permissions</li><li>Large databases</li><li>Custom AI systems</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="support">
-  <div class="section-inner">
-    <div class="section-head">
-      <div><div class="kicker">After Launch</div><h2>Ongoing Support</h2></div>
-      <p class="section-intro">We can also look after the system after it launches. These care plans are for business systems, automations and custom or large websites; website packages already include domain, hosting and security in their monthly fee.</p>
-    </div>
-    <div class="cards">
-      <article class="card"><div class="card-top"><h3>Essential Care</h3></div><div class="price">R299 <small>/ month</small></div><p>For straightforward websites.</p><ul class="good-for"><li>Hosting management</li><li>Backups</li><li>Basic maintenance</li><li>Security and software updates where applicable</li></ul></article>
-      <article class="card"><div class="card-top"><h3>Business Care</h3></div><div class="price">R599 <small>/ month</small></div><p>For businesses that need a bit more help after launch.</p><ul class="good-for"><li>Everything in Essential</li><li>Minor website content changes</li><li>General support</li><li>Basic system monitoring</li></ul></article>
-      <article class="card"><div class="card-top"><h3>Automation Care</h3></div><div class="price">From R999 <small>/ month</small></div><p>For websites or business systems with integrations, automations or AI features that need ongoing monitoring and support.</p><ul class="good-for"><li>Automation monitoring</li><li>Integration support</li><li>Small workflow adjustments</li><li>AI and external service monitoring</li><li>Priority support</li></ul></article>
-    </div>
-    <p class="small-note">Third-party services, usage fees, WhatsApp messaging, AI usage, email sending and similar external costs may be billed separately where applicable.</p>
   </div>
 </section>
 
 <section class="section" id="how-it-works">
   <div class="section-inner">
     <div class="section-head">
-      <div><div class="kicker">Simple Start</div><h2>Not sure what you need?</h2></div>
-      <p class="section-intro">Start with a short conversation. We will help you choose the simplest useful option instead of selling you a system you do not need yet.</p>
+      <div><div class="kicker">Next step</div><h2>Book the <em>audit.</em></h2></div>
+      <p class="section-intro">The audit is free and lasts 30 minutes. We confirm the scope and price with you before any work begins.</p>
     </div>
     <div class="process">
-      <article class="process-card"><h3>Tell us how your business works</h3><p>We have a short conversation about what you do and where you are losing time.</p></article>
-      <article class="process-card"><h3>We recommend the simplest solution</h3><p>Sometimes you only need a website. Sometimes one small automation can save hours every week.</p></article>
-      <article class="process-card"><h3>We build it</h3><p>You get a system designed around your actual business, with clear scope and pricing before work begins.</p></article>
+      <article class="process-card"><h3>Book the audit</h3><p>Pick a time for a free 30-minute workflow audit. Tell us what you want the site or system to do.</p></article>
+      <article class="process-card"><h3>We confirm the price</h3><p>You get a clear scope and price before work starts. Bigger or more complex work is quoted separately.</p></article>
+      <article class="process-card"><h3>We build it</h3><p>Once you say yes, we build the package you booked.</p></article>
     </div>
-    <div class="hero-actions" style="margin-top:34px"><a class="btn primary" href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" data-event="workflow_audit_click">Book a Free 30-Minute Discovery Call</a></div>
+    <div class="hero-actions" style="margin-top:34px"><a class="btn primary" href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" data-event="workflow_audit_click">Book a free 30-minute workflow audit</a></div>
   </div>
 </section>
 
 <div class="disclaimer">
-  <div class="disclaimer-inner">Prices shown are starting prices and exclude any third-party services or usage fees unless specifically stated. Final pricing depends on the size and complexity of the project. We will always confirm the scope and price before work begins.</div>
+  <div class="disclaimer-inner">Prices shown are the current packages. Hosting is billed from the month after the site launches. A bigger or more complex website is quoted separately. Third-party fees, such as messaging or booking-app costs, are not included unless we say so in the quote. We confirm the scope and price before work begins.</div>
 </div>
 
 <footer>
@@ -401,6 +443,23 @@
       menu.classList.remove('is-open');
       btn.setAttribute('aria-expanded','false');
     }));
+  });
+
+  const root=document.documentElement;
+  const buttons=document.querySelectorAll('.currency-toggle button[data-currency]');
+  const nodes=document.querySelectorAll('[data-zar][data-usd]');
+  function setCurrency(currency){
+    const next=currency==='usd'?'usd':'zar';
+    root.setAttribute('data-currency',next);
+    nodes.forEach(el=>{
+      el.textContent=el.getAttribute('data-'+next);
+    });
+    buttons.forEach(btn=>{
+      btn.setAttribute('aria-pressed', String(btn.getAttribute('data-currency')===next));
+    });
+  }
+  buttons.forEach(btn=>{
+    btn.addEventListener('click',()=>setCurrency(btn.getAttribute('data-currency')));
   });
 })();
 </script>
