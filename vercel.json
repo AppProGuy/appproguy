@@ -1,4 +1,21 @@
 {
     "cleanUrls": true,
-    "trailingSlash": false
+    "trailingSlash": false,
+    "redirects": [
+        {
+            "source": "/services/openclaw.html",
+            "destination": "/services/ai-command-agent",
+            "permanent": true
+        },
+        {
+            "source": "/services/openclaw/",
+            "destination": "/services/ai-command-agent",
+            "permanent": true
+        },
+        {
+            "source": "/services/openclaw",
+            "destination": "/services/ai-command-agent",
+            "permanent": true
+        }
+    ]
 }
