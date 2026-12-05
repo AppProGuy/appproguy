@@ -7,6 +7,9 @@
         { "source": "/blog/the-6-8-week-phase-1-software-build-what-actually-happens/", "destination": "/blog/the-phase-1-software-build-what-actually-happens", "permanent": true },
         { "source": "/pitch", "destination": "/book", "permanent": true },
         { "source": "/pitch.html", "destination": "/book", "permanent": true },
-        { "source": "/pitch/", "destination": "/book", "permanent": true }
+        { "source": "/pitch/", "destination": "/book", "permanent": true },
+        { "source": "/services/openclaw", "destination": "/services/ai-command-agent", "permanent": true },
+        { "source": "/services/openclaw.html", "destination": "/services/ai-command-agent", "permanent": true },
+        { "source": "/services/openclaw/", "destination": "/services/ai-command-agent", "permanent": true }
     ]
 }
