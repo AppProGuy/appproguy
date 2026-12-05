@@ -1,4 +1,9 @@
 {
     "cleanUrls": true,
-    "trailingSlash": false
+    "trailingSlash": false,
+    "redirects": [
+        { "source": "/blog/the-6-8-week-phase-1-software-build-what-actually-happens", "destination": "/blog/the-phase-1-software-build-what-actually-happens", "permanent": true },
+        { "source": "/blog/the-6-8-week-phase-1-software-build-what-actually-happens.html", "destination": "/blog/the-phase-1-software-build-what-actually-happens", "permanent": true },
+        { "source": "/blog/the-6-8-week-phase-1-software-build-what-actually-happens/", "destination": "/blog/the-phase-1-software-build-what-actually-happens", "permanent": true }
+    ]
 }
