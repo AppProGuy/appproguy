@@ -14,7 +14,6 @@ For local testing, open:
 
 ```text
 http://localhost:8000
-http://localhost:8000/pitch.html
 http://localhost:8000/solutions.html
 http://localhost:8000/pricing.html
 http://localhost:8000/services/replace-excel.html
@@ -27,7 +26,6 @@ paths may 404 locally.
 Production/Vercel uses clean URLs:
 
 ```text
-/pitch
 /solutions
 /pricing
 /services/replace-excel
