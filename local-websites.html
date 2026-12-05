@@ -45,7 +45,7 @@
   .menu-toggle{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:64px;border:1px solid var(--black);background:var(--white);color:var(--black);padding:9px 12px;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.2em;text-transform:uppercase;box-shadow:3px 3px 0 var(--black);cursor:pointer}
   .menu-toggle:hover{background:var(--lime)}
   @media(min-width:521px){.cta{display:inline-flex}nav{padding:0 20px}}
-  @media(min-width:981px){
+  @media(min-width:861px){
     nav{padding:0 40px}.nav-right{gap:32px}.menu-toggle{display:none}
     .nav-links{display:flex;position:static;flex-direction:row;gap:24px;padding:0;border:0;box-shadow:none;background:none}
     .nav-links a{padding:0;min-height:0;border:0;opacity:.55;transition:opacity .2s}
@@ -258,19 +258,26 @@
   gtag('config', 'G-JJ219LQSGH');
 </script>
 <script src="/analytics.js" defer></script>
+
+<style id="who-needs-ai-chrome">
+  footer{flex-wrap:wrap}
+  .f-services{flex-basis:100%;width:100%;text-align:center;margin-top:8px}
+  .f-services a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:4px 10px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;text-decoration:underline;text-underline-offset:3px;opacity:.8;color:inherit}
+  .f-services a:hover,.f-services a:focus-visible{opacity:1}
+  .nav-links a[aria-current="page"]{opacity:1}
+</style>
+
 </head>
 <body>
 <nav>
   <a href="/" class="logo">App Pro <em>Guy</em></a>
   <div class="nav-right">
     <div class="nav-links" id="site-menu">
-      <a href="/">Home</a>
+      <a href="/who-needs-ai" data-event="who_needs_ai_nav_click">Who needs AI</a>
       <a href="/solutions" data-event="solutions_nav_click">Solutions</a>
-      <a href="/pricing" data-event="pricing_nav_click">Pricing</a>
-      <a href="/local-websites" class="active" aria-current="page" data-event="local_websites_nav_click">Local Websites</a>
-      <a href="/services/ai-automation" data-event="service_internal_link_click">AI Automation</a>
       <a href="/blog">Blog</a>
-      <a href="/pitch" data-event="workflow_audit_click">Pitch</a>
+      <a href="/local-websites" data-event="local_websites_nav_click" class="active" aria-current="page">Portfolio</a>
+      <a href="/pricing" data-event="pricing_nav_click">Pricing</a>
     </div>
     <a href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" class="cta" data-event="local_websites_call_click">Book Call</a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
@@ -467,6 +474,10 @@
   <div class="f-logo">App Pro <em>Guy</em></div>
   <div class="f-mid">Custom Software, AI Automation and Command Centre Systems</div>
   <div class="f-right">Muthala Marketplace (Pty) Ltd<br>South Africa</div>
+
+  <div class="f-services" role="navigation" aria-label="Services">
+    <a href="/who-needs-ai" data-event="who_needs_ai_footer_click">Who needs AI</a>
+  </div>
 </footer>
 
 <script>

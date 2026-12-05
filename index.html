@@ -62,6 +62,37 @@
   @keyframes bl{0%,49%{opacity:1}50%,100%{opacity:0}}
   @media(max-width:860px){.hero-ctas{margin-top:24px}.hero-ctas .btn{padding:14px 22px;font-size:9px}}
 
+
+  .logo-bar{background:var(--black);color:var(--white);border-bottom:2px solid var(--black);padding:36px 0 28px}
+  .logo-bar-heading{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.32em;text-transform:uppercase;text-align:center;margin:0 48px 28px;opacity:.7;font-weight:400}
+  .logo-marquee{overflow:hidden;width:calc(100% - 96px);margin-inline:auto;--fade:40px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--fade),#000 calc(100% - var(--fade)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--fade),#000 calc(100% - var(--fade)),transparent)}
+  .logo-track{display:flex;width:max-content;animation:logo-bar-scroll 45s linear infinite;will-change:transform}
+  .logo-marquee:hover .logo-track,.logo-marquee:focus-within .logo-track{animation-play-state:paused}
+  .logo-set{display:flex;align-items:center;gap:56px;list-style:none;margin:0;padding:0 56px 0 0;flex-shrink:0}
+  .logo-bar-item{display:flex;align-items:center;justify-content:center;flex-shrink:0;margin:0;min-height:80px}
+  .logo-bar-item img{display:block;height:auto;width:auto;max-height:52px;max-width:220px;object-fit:contain;flex-shrink:0}
+  .logo-bar-item.is-stacked img{max-height:78px;max-width:168px}
+  .logo-bar-item.is-on-light{background:var(--white);padding:12px 16px}
+  .logo-bar-item.is-on-light img{max-height:44px;max-width:200px}
+  .logo-bar-name{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-style:italic;font-size:26px;letter-spacing:-.02em;color:var(--white);white-space:nowrap;line-height:1}
+  @keyframes logo-bar-scroll{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+  @media(max-width:860px){
+    .logo-bar{padding:28px 0 22px}
+    .logo-bar-heading{margin:0 20px 22px;font-size:9px}
+    .logo-set{gap:40px;padding:0 40px 0 0}
+    .logo-bar-item img{max-height:44px;max-width:180px}
+    .logo-bar-item.is-stacked img{max-height:66px;max-width:136px}
+    .logo-bar-item.is-on-light{padding:10px 12px}
+    .logo-bar-name{font-size:22px}
+    .logo-marquee{width:calc(100% - 32px);--fade:20px}
+  }
+  @media(prefers-reduced-motion:reduce){
+    .logo-track{animation:none;flex-wrap:wrap;justify-content:center;width:100%;max-width:1280px;margin:0 auto;padding:0 20px;transform:none;will-change:auto}
+    .logo-set{flex-wrap:wrap;justify-content:center;padding:0;gap:28px 40px;flex-shrink:1;width:100%;max-width:100%}
+    .logo-set[aria-hidden="true"]{display:none}
+    .logo-marquee{-webkit-mask-image:none;mask-image:none;overflow:visible;width:auto;max-width:1280px;margin-inline:auto}
+  }
+
   .fit-strip{border-bottom:2px solid var(--black);background:linear-gradient(135deg,rgba(184,255,92,.16),rgba(92,240,255,.08) 46%,transparent)}
   .fit-inner{max-width:1280px;margin:0 auto;padding:28px 48px;display:grid;grid-template-columns:1.25fr .75fr;gap:28px;align-items:center}
   .fit-label{font-size:9px;letter-spacing:.28em;text-transform:uppercase;opacity:.45;margin-bottom:10px}
@@ -123,6 +154,18 @@
   .local-teaser a:hover{background:var(--lime);color:var(--black)}
   .local-teaser a:focus-visible{outline:3px solid var(--black);outline-offset:3px}
   @media(max-width:760px){.local-teaser{grid-template-columns:1fr;padding:22px 20px;box-shadow:4px 4px 0 var(--black)}.local-teaser a{white-space:normal;text-align:center}}
+
+  .ai-teaser{margin-top:24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 32px;align-items:center;background:var(--white);border:2px solid var(--black);box-shadow:6px 6px 0 var(--black);padding:26px 28px}
+  .ai-teaser-eyebrow{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.32em;text-transform:uppercase;opacity:.55;margin-bottom:10px}
+  .ai-teaser h3{font-family:'Playfair Display',serif;font-size:clamp(26px,3vw,36px);line-height:1;letter-spacing:-.02em;margin-bottom:10px}
+  .ai-teaser p{font-size:14px;line-height:1.6;max-width:640px}
+  .ai-teaser-chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:16px 0 0;padding:0}
+  .ai-teaser-chips li{border:1px solid var(--black);background:var(--lime);padding:6px 10px;font-size:10px;letter-spacing:.04em}
+  .ai-teaser a{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;background:var(--black);color:var(--white);border:1px solid var(--black);padding:16px 22px;min-height:48px;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;box-shadow:3px 3px 0 var(--lime);transition:background .2s,color .2s;text-align:center}
+  .ai-teaser a:hover{background:var(--lime);color:var(--black)}
+  .ai-teaser a:focus-visible{outline:3px solid var(--black);outline-offset:3px}
+  @media(max-width:760px){.ai-teaser{grid-template-columns:1fr;padding:22px 20px;box-shadow:4px 4px 0 var(--black)}.ai-teaser a{white-space:normal}}
+
   @media(max-width:980px){.live-work{padding:0 20px 80px}.live-work-head,.work-gallery{grid-template-columns:1fr}.live-work-head{gap:20px}.work-meta{grid-template-columns:1fr}.work-visit{justify-self:start}.work-card--system{grid-template-columns:1fr}.work-card--system .work-frame{aspect-ratio:16/11;min-height:0;border-right:0;border-bottom:2px solid var(--black)}.work-card--system .work-meta{padding:24px}}
   @media(max-width:600px){.work-steps{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}}
   .morph{position:relative;height:580px;border:2px solid var(--black);background:var(--white);overflow:hidden}
@@ -490,6 +533,15 @@
 </script>
 <script src="/analytics.js" defer></script>
 
+
+<style id="who-needs-ai-chrome">
+  footer{flex-wrap:wrap}
+  .f-services{flex-basis:100%;width:100%;text-align:center;margin-top:8px}
+  .f-services a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:4px 10px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;text-decoration:underline;text-underline-offset:3px;opacity:.8;color:inherit}
+  .f-services a:hover,.f-services a:focus-visible{opacity:1}
+  .nav-links a[aria-current="page"]{opacity:1}
+</style>
+
 </head>
 <body>
 
@@ -497,14 +549,11 @@
   <a href="/" class="logo">App Pro <em>Guy</em></a>
   <div class="nav-right">
     <div class="nav-links" id="site-menu">
-      <a href="#showcase">The Shift</a>
+      <a href="/who-needs-ai" data-event="who_needs_ai_nav_click">Who needs AI</a>
       <a href="/solutions" data-event="solutions_nav_click">Solutions</a>
-      <a href="/services/ai-automation" data-event="service_internal_link_click">AI Automation</a>
       <a href="/blog">Blog</a>
-      <a href="#why">Why APG</a>
+      <a href="/local-websites" data-event="local_websites_nav_click">Portfolio</a>
       <a href="/pricing" data-event="pricing_nav_click">Pricing</a>
-      <a href="/local-websites" data-event="local_websites_nav_click">Local Websites</a>
-      <a href="/pitch" data-event="workflow_audit_click">Pitch</a>
     </div>
     <a href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" class="cta" data-event="workflow_audit_click">Book Audit</a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
@@ -526,6 +575,34 @@
     <div class="instruct"><span class="blink"></span>Scroll down → hit the button → watch your chaos become a Command Centre</div>
   </div>
 </header>
+
+<section class="logo-bar" aria-labelledby="logo-bar-heading">
+  <h2 class="logo-bar-heading" id="logo-bar-heading">Businesses we've built for</h2>
+  <div class="logo-marquee">
+    <div class="logo-track">
+      <ul class="logo-set">
+        <li class="logo-bar-item"><img src="/assets/logos/prosperity-enterprises.png" alt="Prosperity Enterprises" width="720" height="132"></li>
+        <li class="logo-bar-item is-on-light"><img src="/assets/logos/sienna-shea-butter.jpg" alt="Sienna Shea Butter" width="824" height="351"></li>
+        <li class="logo-bar-item is-stacked"><img src="/assets/logos/audio-pro-guy.png" alt="Audio Pro Guy" width="1000" height="477"></li>
+        <li class="logo-bar-item"><img src="/assets/logos/zwo-ita-plants.png" alt="Zwo Ita Plants" width="998" height="299"></li>
+        <li class="logo-bar-item is-on-light"><img src="/assets/logos/maranje-consulting.png" alt="Maranje Consulting" width="884" height="172"></li>
+        <li class="logo-bar-item is-on-light"><img src="/assets/logos/betec.png" alt="BETEC" width="900" height="398"></li>
+        <li class="logo-bar-item"><img src="/assets/logos/multiland-group.png" alt="Multiland Group" width="144" height="80"></li>
+        <li class="logo-bar-item"><span class="logo-bar-name">King Lutendo</span></li>
+      </ul>
+      <ul class="logo-set" aria-hidden="true">
+        <li class="logo-bar-item"><img src="/assets/logos/prosperity-enterprises.png" alt="" width="720" height="132"></li>
+        <li class="logo-bar-item is-on-light"><img src="/assets/logos/sienna-shea-butter.jpg" alt="" width="824" height="351"></li>
+        <li class="logo-bar-item is-stacked"><img src="/assets/logos/audio-pro-guy.png" alt="" width="1000" height="477"></li>
+        <li class="logo-bar-item"><img src="/assets/logos/zwo-ita-plants.png" alt="" width="998" height="299"></li>
+        <li class="logo-bar-item is-on-light"><img src="/assets/logos/maranje-consulting.png" alt="" width="884" height="172"></li>
+        <li class="logo-bar-item is-on-light"><img src="/assets/logos/betec.png" alt="" width="900" height="398"></li>
+        <li class="logo-bar-item"><img src="/assets/logos/multiland-group.png" alt="" width="144" height="80"></li>
+        <li class="logo-bar-item"><span class="logo-bar-name">King Lutendo</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
 
 <section class="fit-strip" aria-label="Who App Pro Guy is for">
   <div class="fit-inner">
@@ -914,46 +991,89 @@
       </div>
       <a href="/local-websites" data-event="local_websites_teaser_click">See local websites</a>
     </aside>
+    <aside class="ai-teaser" aria-labelledby="ai-teaser-title">
+      <div>
+        <p class="ai-teaser-eyebrow">AI automation</p>
+        <h3 id="ai-teaser-title">Who needs an AI agency?</h3>
+        <p>If enquiries sit in WhatsApp, quotes go out late, or your team still chases invoices and documents by hand, see which workflows AI can take off your team.</p>
+        <ul class="ai-teaser-chips">
+          <li>Missed or late enquiry replies</li>
+          <li>Quotes that take too long</li>
+          <li>Invoices and documents chased by hand</li>
+        </ul>
+      </div>
+      <a href="/who-needs-ai" data-event="who_needs_ai_teaser_click">See where AI can help</a>
+    </aside>
   </div>
 </section>
 
-<!-- SOCIAL PROOF -->
-<section class="proof">
-  <div class="proof-inner">
-    <div class="proof-eyebrow">// WHAT OUR CLIENTS SAY</div>
-    <div class="proof-grid">
-      <div class="testimonial reveal">
-        <p class="tq">"We went from 3 spreadsheets and a WhatsApp group to one live dashboard. Now the whole team works from the same view."</p>
-        <div class="tauthor"><strong>Michael Jacobs</strong><span>Operations Manager, Waste Collection</span></div>
-      </div>
-      <div class="testimonial reveal">
-        <p class="tq">"My team stopped phoning me for updates. Everything they need is in the system, live and ready before the morning stand-up."</p>
-        <div class="tauthor"><strong>Pieter van der Merwe</strong><span>Owner, Fleet &amp; Logistics</span></div>
-      </div>
-      <div class="testimonial reveal">
-        <p class="tq">"The client portal alone paid for the whole system. Customers check their own invoices now instead of calling us."</p>
-        <div class="tauthor"><strong>Naledi Mokoena</strong><span>Director, Property Management</span></div>
-      </div>
-    </div>
-    <div class="proof-logos">
-      <span>Trusted by 12+ South African businesses across waste, fleet, property, and construction</span>
+<!-- CLIENT REVIEWS -->
+<section class="reviews" id="reviews" aria-labelledby="reviews-title">
+  <div class="reviews-inner">
+    <h2 class="reviews-title" id="reviews-title">Client reviews</h2>
+    <p class="reviews-lead">Reviews from our clients are on their way.</p>
+    <!--
+      To publish a review, remove the is-empty class from one slot below
+      and replace its comment with:
+
+      <blockquote>
+        <p>QUOTE</p>
+      </blockquote>
+      <figcaption>
+        <strong>NAME</strong>
+        <span>BUSINESS</span>
+      </figcaption>
+      Optional logo: <img src="PATH" alt="BUSINESS" width="" height="">
+
+      Then delete the lead line above if you no longer need it.
+    -->
+    <div class="reviews-grid">
+      <figure class="review-slot is-empty">
+        <!--
+          Slot 1
+          quote:
+          name:
+          business:
+          logo:
+        -->
+      </figure>
+      <figure class="review-slot is-empty">
+        <!--
+          Slot 2
+          quote:
+          name:
+          business:
+          logo:
+        -->
+      </figure>
+      <figure class="review-slot is-empty">
+        <!--
+          Slot 3
+          quote:
+          name:
+          business:
+          logo:
+        -->
+      </figure>
     </div>
   </div>
 </section>
 
 <style>
-  .proof{padding:80px 48px;border-top:2px solid var(--black);border-bottom:2px solid var(--black)}
-  .proof-inner{max-width:1280px;margin:0 auto}
-  .proof-eyebrow{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.3em;text-transform:uppercase;opacity:.4;margin-bottom:40px}
-  .proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
-  @media(max-width:860px){.proof-grid{grid-template-columns:1fr;gap:24px}.proof{padding:60px 20px}}
-  .testimonial{padding:32px;border:2px solid var(--black);position:relative;box-shadow:4px 4px 0 var(--black)}
-  .testimonial::before{content:'\201C';position:absolute;top:12px;left:18px;font-family:'Playfair Display',serif;font-size:48px;line-height:1;opacity:.12}
-  .tq{font-family:'Playfair Display',serif;font-size:16px;font-style:italic;line-height:1.6;font-weight:400;margin-bottom:20px}
-  .tauthor{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em}
-  .tauthor strong{display:block;font-size:12px;letter-spacing:.05em;margin-bottom:2px}
-  .tauthor span{opacity:.5}
-  .proof-logos{margin-top:40px;text-align:center;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.15em;text-transform:uppercase;opacity:.35}
+  .reviews{padding:80px 48px;border-top:2px solid var(--black);border-bottom:2px solid var(--black)}
+  .reviews-inner{max-width:1280px;margin:0 auto}
+  .reviews-title{font-family:'Playfair Display',serif;font-size:clamp(28px,3.2vw,42px);font-weight:900;letter-spacing:-.02em;line-height:1.1;margin:0 0 12px;text-align:center}
+  .reviews-lead{text-align:center;font-size:16px;line-height:1.6;opacity:.55;margin:0 0 40px}
+  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  @media(max-width:860px){.reviews-grid{grid-template-columns:1fr;gap:16px}.reviews{padding:60px 20px}.reviews-lead{margin-bottom:28px}}
+  .review-slot{margin:0;padding:32px;min-height:168px;border:2px solid var(--black);box-shadow:4px 4px 0 var(--black);background:var(--white)}
+  .review-slot.is-empty{border:1px solid var(--line);box-shadow:none;background:transparent}
+  .review-slot blockquote{margin:0 0 20px;padding:0}
+  .review-slot blockquote p{font-family:'Playfair Display',serif;font-size:16px;font-style:italic;line-height:1.6;font-weight:400;margin:0}
+  .review-slot figcaption{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em}
+  .review-slot figcaption strong{display:block;font-size:12px;letter-spacing:.05em;margin-bottom:2px}
+  .review-slot figcaption span{opacity:.5}
+  .review-slot img{display:block;max-height:36px;width:auto;margin-top:16px}
 </style>
 
 <!-- AI / ERROR STATS -->
@@ -1396,6 +1516,10 @@
   <div class="f-logo">App Pro Guy</div>
   <div class="f-mid">Custom Software, AI Automation and Command Centre Systems</div>
   <div class="f-right">© 2026 App Pro Guy<br>Muthala Marketplace (Pty) Ltd</div>
+
+  <div class="f-services" role="navigation" aria-label="Services">
+    <a href="/who-needs-ai" data-event="who_needs_ai_footer_click">Who needs AI</a>
+  </div>
 </footer>
 
 <!-- Lenis smooth scroll -->

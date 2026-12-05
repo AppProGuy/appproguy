@@ -78,21 +78,26 @@
 </script>
 <script src="/analytics.js" defer></script>
 
+
+<style id="who-needs-ai-chrome">
+  footer{flex-wrap:wrap}
+  .f-services{flex-basis:100%;width:100%;text-align:center;margin-top:8px}
+  .f-services a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:4px 10px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;text-decoration:underline;text-underline-offset:3px;opacity:.8;color:inherit}
+  .f-services a:hover,.f-services a:focus-visible{opacity:1}
+  .nav-links a[aria-current="page"]{opacity:1}
+</style>
+
 </head>
 <body>
 <nav>
   <a href="/" class="logo">App Pro <em>Guy</em></a>
   <div class="nav-right">
     <div class="nav-links" id="site-menu">
+      <a href="/who-needs-ai" data-event="who_needs_ai_nav_click">Who needs AI</a>
       <a href="/solutions" data-event="solutions_nav_click">Solutions</a>
-      <a href="/pricing" data-event="pricing_nav_click">Pricing</a>
-      <a href="/local-websites" data-event="local_websites_nav_click">Local Websites</a>
       <a href="/blog" class="active">Blog</a>
-      <a href="/services/replace-excel" data-event="service_internal_link_click">Replace Excel</a>
-      <a href="/services/command-centre" data-event="service_internal_link_click">Command Centre</a>
-      <a href="/services/ai-automation" data-event="service_internal_link_click">AI Automation</a>
-      <a href="/services/openclaw" data-event="service_internal_link_click">OpenClaw</a>
-      <a href="/pitch" data-event="workflow_audit_click">Pitch</a>
+      <a href="/local-websites" data-event="local_websites_nav_click">Portfolio</a>
+      <a href="/pricing" data-event="pricing_nav_click">Pricing</a>
     </div>
     <a href="https://calendly.com/lufuno-appproguy/30min" target="_blank" rel="noopener" class="cta" data-event="workflow_audit_click">Book Audit</a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
@@ -152,6 +157,10 @@
   <div class="f-logo">App Pro Guy</div>
   <div class="f-mid">Custom Software, AI Automation and Command Centre Systems</div>
   <div class="f-right">© 2026 App Pro Guy<br>Muthala Marketplace (Pty) Ltd</div>
+
+  <div class="f-services" role="navigation" aria-label="Services">
+    <a href="/who-needs-ai" data-event="who_needs_ai_footer_click">Who needs AI</a>
+  </div>
 </footer>
 <script>
 document.querySelectorAll('.menu-toggle').forEach(btn=>{
