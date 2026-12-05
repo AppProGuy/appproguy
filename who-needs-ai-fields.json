@@ -1778,7 +1778,7 @@
     ],
     "fit": "This is a good fit if the work repeats, someone owns the process, and the information lives in systems we can use. Staff count alone does not decide it. If an existing feature already solves it, we will tell you.",
     "ctaLabel": "Book a free 30-minute workflow audit",
-    "ctaHref": "https://calendly.com/lufuno-appproguy/30min",
+    "ctaHref": "/book",
     "ctaEvent": "workflow_audit_click"
   },
   "softPrompt": {
