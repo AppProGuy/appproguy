@@ -169,6 +169,7 @@
 
   @media(max-width:980px){.live-work{padding:0 20px 80px}.live-work-head,.work-gallery{grid-template-columns:1fr}.live-work-head{gap:20px}.work-meta{grid-template-columns:1fr}.work-visit{justify-self:start}.work-card--system{grid-template-columns:1fr}.work-card--system .work-frame{aspect-ratio:16/11;min-height:0;border-right:0;border-bottom:2px solid var(--black)}.work-card--system .work-meta{padding:24px}}
   @media(max-width:600px){.work-steps{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}}
+  @media(min-width:981px){.work-card--center{grid-column:1/-1;width:calc(50% - 14px);justify-self:center}}
   .morph{position:relative;height:580px;border:2px solid var(--black);background:var(--white);overflow:hidden}
   .morph::before{content:attr(data-n);position:absolute;bottom:-12px;left:24px;background:var(--white);padding:0 10px;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.25em;z-index:20}
   .morph .label{position:absolute;top:0;left:0;right:0;min-height:92px;padding:16px 22px;background:var(--black);color:var(--white);display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:30px;align-items:center;z-index:15}
@@ -1127,6 +1128,23 @@
             </div>
           </div>
           <span class="work-visit work-private">Private client system</span>
+        </div>
+      </article>
+      <article class="work-card work-card--center reveal" data-index="06" aria-labelledby="work-takecam-title">
+        <div class="work-frame">
+          <img src="/assets/showcase/takecam.jpg" alt="TakeCam web recorder page with one big Get ready button, showing the Logic plugin connected" loading="lazy" width="1440" height="990">
+        </div>
+        <div class="work-meta">
+          <div>
+            <h3 id="work-takecam-title">TakeCam <span class="work-sub">one-button recorder for Logic Pro</span></h3>
+            <p>A demo tool for recording Logic Pro sessions. The plugin (AU and VST3) sits on Logic's Stereo Out, passes the audio through untouched, and has one big button to start and stop a take. The web recorder page saves the screen, the camera and Logic's clean mix as separate synced files.</p>
+            <div class="work-tags" aria-label="Project features">
+              <span>Logic Pro plugin</span>
+              <span>AU and VST3</span>
+              <span>Screen and camera</span>
+            </div>
+          </div>
+          <span class="work-visit work-private">Demo, in development</span>
         </div>
       </article>
     </div>
