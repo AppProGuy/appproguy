@@ -147,6 +147,7 @@
   .work-export{margin-top:12px;font-size:12px}
   .work-private{justify-self:start;background:var(--white);color:var(--black);border:1px solid var(--black)}
   @media(prefers-reduced-motion:reduce){.work-card--system,.work-card--system.reveal{transition:none;transform:none;opacity:1}}
+  @media(min-width:981px){.work-card--center{grid-column:1/-1;width:calc(50% - 14px);justify-self:center}}
   .local-teaser{margin-top:44px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 32px;align-items:center;background:#ffd23f;border:2px solid var(--black);box-shadow:6px 6px 0 var(--black);padding:26px 28px}
   .local-teaser h3{font-family:'Playfair Display',serif;font-size:clamp(26px,3vw,36px);line-height:1;letter-spacing:-.02em;margin-bottom:10px}
   .local-teaser p{font-size:14px;line-height:1.6;max-width:640px}
@@ -1100,7 +1101,24 @@
           <span class="work-visit">View site →</span>
         </div>
       </a>
-      <article class="work-card work-card--system reveal" data-index="05" aria-labelledby="work-ops-title">
+      <a class="work-card work-card--center reveal" href="https://multiland-pestcontrol.co.za/" target="_blank" rel="noopener" data-event="portfolio_site_click" data-index="05">
+        <div class="work-frame">
+          <img src="/assets/showcase/multiland-group.jpg" alt="Multiland Group pest control website homepage screenshot" loading="lazy" width="1440" height="990">
+        </div>
+        <div class="work-meta">
+          <div>
+            <h3>Multiland Group</h3>
+            <p>Pest-control website for homes and businesses in Gauteng and Limpopo, with a termite control page, a WhatsApp shop, pest guides, and WhatsApp and call buttons for quotes.</p>
+            <div class="work-tags" aria-label="Project features">
+              <span>Pest control</span>
+              <span>WhatsApp quotes</span>
+              <span>Local business</span>
+            </div>
+          </div>
+          <span class="work-visit">View site →</span>
+        </div>
+      </a>
+      <article class="work-card work-card--system reveal" data-index="06" aria-labelledby="work-ops-title">
         <div class="work-frame">
           <img src="/assets/showcase/ops-invoicing-illustrative.jpg" alt="Illustrative mockup of an operations and invoicing dashboard" loading="lazy" width="1440" height="1200" onerror="this.remove()">
           <span class="work-badge">Illustrative</span>
